@@ -1,9 +1,10 @@
 {
- "publisher": "make-tanakh-work",
- "login": "larsgson",
- "name": "make-tanakh-work",
- "url": "https://github.com/larsgson/make-tanakh-work",
- "language": "Bernese Swiss German",
- "code": "gsw",
- "named": "2026-11-17"
+ "publishers": [
+  {
+   "login": "larsgson",
+   "name": "make-tanakh-work",
+   "url": "https://github.com/larsgson/make-tanakh-work",
+   "analysis": "hf://datasets/bcv-commons/language-analysis/gsw-be"
+  }
+ ]
 }
