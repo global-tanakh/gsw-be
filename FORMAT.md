@@ -30,6 +30,10 @@ status_labels: ["Modenhed", "Oversættelse", "Eksegetisk bearbejdning", "Litter�
   Values are JSON strings. Other keys may follow; the editor shows them as they are. People change the status in the editor,
   in their proposal like the text; every save sets `date` to the day of the save, in the form the file uses (`17.08.2026` or
   `2026-08-17`). The drafting side writes its machine status only on chapters without a status from people.
+- **A partial chapter** (agreed with make-tanakh-work 2026-11-27) holds only the verses drafted so far, and its front matter
+  names them: `partial: "1-3, 26"` (a JSON string of verse numbers and ranges, ascending or not), exactly the verses in the
+  text. The verses drafted later come in as the publisher's pull requests, each updating the line; the one that completes the
+  chapter removes it. A chapter without the line is whole. The editor says which verses are drafted.
 - **`# title`**: the chapter title, one line. **`## heading`**: a section heading; it stands before the verse line it precedes.
 - **Verse lines**: `chapter:verse<TAB>text`, one verse per line, in ascending order, translatable text only: no verse
   markers, no notes, no line-break marks. A verse without text has an empty text field. Verse numbers follow the Hebrew
@@ -131,12 +135,15 @@ exactly where the word's rendering begins: 97.6% of the 24,329 lines), `in` or `
 - Alternative drafts (section 9) get every check above, and: `alternative:` equal to the folder's kind, `built:` a date,
   `# units: authored`, all four files present, a README line per kind, no other file under `.tanakh/alternatives/`. A pull
   request that touches them gets a notice (only the publisher writes them). `layout_keys.py` takes their books too.
-- Derived files (the alternatives, `.tanakh/runs/`, `.parts`, `.feats`): a pull request by anyone but the publisher
-  (`.tanakh/publisher.json` `login`) that touches them gets a notice.
+- Derived files (the alternatives, `.tanakh/runs/`, `.parts`, `.feats`): a pull request by anyone but a publisher
+  (`.tanakh/publisher.json` `publishers[].login`) that touches them gets a notice.
+- A `partial:` line (section 1) names exactly the verses in the text. `.tanakh/publisher.json` (section 13): the list, each
+  login once, `analysis` an `hf://datasets/...` location.
 - `.parts` (section 12): the header; per row its verse (a row whose verse hash does not match is stale: a notice, not an
   error), one cell per token, readable pieces that give the token.
 - Edit records (section 10): the file name, each line a JSON object, `who` the file's login, `op`, `cat` and `scope` from the
-  lists, `ref` a verse of the chapter. `.tanakh/language.json` (section 11): its three keys.
+  lists, `ref` a verse of the chapter. `.tanakh/language.json` (section 11): its keys, and the repository's name (`<code>` or
+  `<code>-<variety>`).
 
 ## 7. Derived formats
 
@@ -240,10 +247,28 @@ the proposal is merged. One file per save, so two proposals never touch the same
 
 ```json
 { "code": "dan", "name": "Danish", "native": "dansk", "bcp47": "da" }
+{ "code": "gsw", "variety": "be", "name": "Bernese Swiss German", "native": "Bärndütsch", "bcp47": "gsw-CH-u-sd-chbe" }
 ```
 
-`code` the ISO 639-3 code (the repository's name); `name` in English; `native` optional; `bcp47` the tag for spell checking and
-fonts (the two-letter code where there is one). Written when the repository is made (`tools/init_language.sh`).
+`code` the ISO 639-3 code; `variety` (optional, agreed with make-tanakh-work 2026-11-27) a dialect's place tag, 2 to 8
+lower-case letters or digits (`be`, `wien`, `opf`, `kurpf`). The repository is named `<code>`, or `<code>-<variety>` for a
+dialect (`gsw-be`, `bar-wien`; a plain code stays plain: `dan`, `pfl`). The place tag is ours, not a BCP 47 subtag: `be` is
+Bern, while BCP 47's `BE` is Belgium, so `bcp47` never takes it over. `name` in English, naming the dialect where there is one;
+`native` optional (left out while unknown, never empty).
+
+`bcp47` is the official language tag (BCP 47, agreed with make-tanakh-work 2026-11-28), shown to every reviewer beside the
+short name: the editor's top bar, and part by part on the review page. The repository's name never changes; the tag may, when
+a better one exists (a registered variant), in a pull request. Its rules (checked in CI):
+- its language subtag, as written, is `code` or the code's two-letter form (`da` for `dan`, `av` for `ava`); the precise
+  individual code stays (`bcc`, not the macrolanguage `bal` that some libraries rewrite it to);
+- a plain language carries no place; a region may follow where it helps (`pt-BR`);
+- a dialect's tag names its place: the country, then `-u-sd-<ISO 3166-2 subdivision>` where the place is one (Bern
+  `gsw-CH-u-sd-chbe`, Vienna `bar-AT-u-sd-at9`); otherwise private use with the variety, after the nearest subdivision when
+  the place lies within one (Upper Palatinate `bar-DE-u-sd-deby-x-opf`, the Electoral Palatinate `pfl-DE-x-kurpf`).
+
+The publisher keeps the tags: it writes `language.json` with the first push and keeps the list of planned repositories. A dialect's editor
+falls back on its language's glosses (section 8: lexeme-aligner's editions of `code`). Written when the repository is made
+by the publisher with the first push (the repository itself: `tools/new_languages.sh`).
 
 ## 12. Word parts (`<BOOK>_<CCC>.parts`, derived; make-tanakh-parts/1, agreed with make-tanakh-grammar 2026-11-10)
 
@@ -272,8 +297,19 @@ Written by the publisher beside a chapter (and beside an alternative), never edi
   dataset bcv-commons/clause-columns, which never enters a language repo (CC0). The file names the dataset, its revision, the
   file and its SHA-256, the layout it is keyed by, the join (a `.units` key's part before `-` is the dataset's `clause_key`;
   all pieces `/n` share it), and the columns to match on.
-- `.tanakh/publisher.json`: `{ login, name, url }`. These, the alternatives and `.parts` are derived: a pull request by anyone
-  but the publisher's `login` that touches them gets a notice.
+- `.tanakh/publisher.json` (a list since 2026-11-27, with make-tanakh-work): the work copies that publish drafts here,
+  `{"publishers": [{"login": "<GitHub account of its pull requests>", "name": "...", "url": "https://...",
+  "analysis": "hf://datasets/<owner>/<dataset>/<folder>"}]}`; `login` required and each once, the rest optional. `analysis`
+  is where that publisher's analysis of this language lives on Hugging Face (its own dataset, `<folder>` the repository's
+  name); it never enters the repository. The first form, one object `{ login, name, url }`, is still read as a list of one.
+  These, the alternatives and `.parts` are derived: a pull request by anyone but a listed `login` that touches them gets a
+  notice. A second publisher's drafts of chapters that already have a main draft come as alternatives (section 9, under its
+  own kinds: a kind names one publisher's method, two publishers never share one; each draft in `.tanakh/runs/` may say
+  `"publisher": "<login>"`) or as a re-draft pull request the team merges or closes, never as an overwrite.
+- **The overview for the reviewers** (2026-11-27): `<folder>/review_overview.md` in a publisher's `analysis` dataset, at its
+  `main` (overwritten with every publish, no history). The review page shows it read only, as plain text, with a link to it;
+  it is not in the language repository. It is shown on a public page: no protected text (the CLAUDE.md rule) and, for a team
+  whose texts are not free, counts only.
 - **The screen mark** (agreed with make-tanakh-research 2026-11-17): each draft in `.tanakh/runs/` carries
   `"screen": {"verbatim": "passed" | "not needed", "threshold": {"run": 10, "share": 0.8, "min_run": 5, "scope": "same verse"},
   "against": "the team's text", "checked": "YYYY-MM-DD"}`. The rule (the user's, 2026-11-04): a draft unit fails when it repeats
