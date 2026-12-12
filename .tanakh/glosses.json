@@ -3,14 +3,15540 @@
 "language": "gsw",
 "source": {
 "repo": "larsgson/make-tanakh-work",
-"commit": "7275154f",
+"commit": "ca4f364b",
 "editions": [
 "ch-de-be_BSB"
 ],
-"chapters": 929
+"chapters": 956
 },
-"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) and MACULA Greek via lexeme-spine-macula, CC BY 4.0",
 "lexemes": {
+"grc:1006": [
+[
+"weid",
+2
+]
+],
+"grc:1011": [
+[
+"hei si der plan gfasset",
+1
+],
+[
+"hei beschlosse",
+1
+]
+],
+"grc:1012": [
+[
+"er s beschlosse het",
+1
+]
+],
+"grc:1014": [
+[
+"weit dihr",
+1
+]
+],
+"grc:1016": [
+[
+"ochse",
+2
+]
+],
+"grc:1023": [
+[
+"arm",
+1
+]
+],
+"grc:1024": [
+[
+"o nume bitzli",
+1
+]
+],
+"grc:1027": [
+[
+"e donner",
+1
+]
+],
+"grc:103": [
+[
+"singet",
+1
+]
+],
+"grc:1033": [
+[
+"ässe",
+1
+]
+],
+"grc:1035": [
+[
+"spys",
+2
+],
+[
+"es ässe",
+1
+],
+[
+"di spys",
+1
+]
+],
+"grc:1042": [
+[
+"gabbata",
+1
+]
+],
+"grc:1049": [
+[
+"opferstock",
+1
+]
+],
+"grc:1056": [
+[
+"galiläa",
+17
+]
+],
+"grc:1057": [
+[
+"galiläer",
+1
+]
+],
+"grc:1062": [
+[
+"hochzyt",
+2
+]
+],
+"grc:1063": [
+[
+"nämlech",
+32
+],
+[
+"ja",
+21
+],
+[
+"denn nämlech",
+1
+],
+[
+"aber",
+1
+],
+[
+"und",
+1
+]
+],
+"grc:1065": [
+[
+"sicher",
+1
+],
+[
+"doch",
+1
+]
+],
+"grc:1069": [
+[
+"nachbere",
+1
+]
+],
+"grc:1072": [
+[
+"füllet",
+1
+],
+[
+"si hei gfüllt",
+1
+],
+[
+"hei gfüllt",
+1
+]
+],
+"grc:1074": [
+[
+"generatione",
+2
+]
+],
+"grc:1079": [
+[
+"geburt aa",
+1
+]
+],
+"grc:1080": [
+[
+"gebore wärde",
+3
+],
+[
+"gebore isch",
+3
+],
+[
+"gebore wird",
+2
+],
+[
+"er uf d wält cho isch",
+2
+],
+[
+"sy geboren sy si geboren",
+1
+],
+[
+"sy uf d wält cho",
+1
+],
+[
+"er syg uf d wält cho",
+1
+],
+[
+"wo uf d wält cho isch",
+1
+]
+],
+"grc:1088": [
+[
+"alt",
+1
+]
+],
+"grc:1089": [
+[
+"het versuecht",
+1
+],
+[
+"de gspürt er",
+1
+]
+],
+"grc:109": [
+[
+"i luft",
+1
+]
+],
+"grc:1092": [
+[
+"wybuur",
+1
+]
+],
+"grc:1093": [
+[
+"ärde",
+6
+],
+[
+"land",
+5
+],
+[
+"bode",
+3
+],
+[
+"ärden",
+1
+],
+[
+"der ärde",
+1
+],
+[
+"vo ärde",
+1
+]
+],
+"grc:1095": [
+[
+"de einisch alt bisch",
+1
+]
+],
+"grc:1096": [
+[
+"isch erschaffe worde",
+3
+],
+[
+"isch gscheh",
+3
+],
+[
+"isch gsi",
+3
+],
+[
+"isch worde",
+2
+],
+[
+"steit",
+2
+],
+[
+"wärde",
+2
+],
+[
+"dihr wärdet",
+2
+],
+[
+"syt",
+2
+]
+],
+"grc:1097": [
+[
+"gchennt",
+3
+],
+[
+"gchenne",
+3
+],
+[
+"weisch",
+2
+],
+[
+"het gmerkt",
+2
+],
+[
+"gmerkt het",
+2
+],
+[
+"verstandet dihr",
+2
+],
+[
+"merke",
+2
+],
+[
+"het gchennt",
+1
+]
+],
+"grc:11": [
+[
+"der abraham",
+6
+],
+[
+"abraham",
+3
+],
+[
+"vom abraham",
+2
+]
+],
+"grc:1101": [
+[
+"kasse",
+2
+]
+],
+"grc:1107": [
+[
+"i bekannt gmacht ha",
+1
+],
+[
+"i ha bekannt gmacht",
+1
+],
+[
+"mache ne no wyter bekannt",
+1
+],
+[
+"er het z wüsse ta",
+1
+],
+[
+"het er z wüsse ta",
+1
+],
+[
+"isch bekannt gmacht worde",
+1
+],
+[
+"erfahre",
+1
+],
+[
+"für dass i cha bekannt mache",
+1
+]
+],
+"grc:1108": [
+[
+"was me cha erchenne",
+1
+]
+],
+"grc:1110": [
+[
+"bekannt",
+1
+],
+[
+"gchennt het",
+1
+]
+],
+"grc:1111": [
+[
+"hei gmulet",
+1
+],
+[
+"mulet",
+1
+],
+[
+"mule",
+1
+],
+[
+"wi gmulet hei",
+1
+]
+],
+"grc:1112": [
+[
+"gmulet worde",
+1
+]
+],
+"grc:1115": [
+[
+"golgota",
+1
+]
+],
+"grc:1118": [
+[
+"eltere",
+7
+]
+],
+"grc:1119": [
+[
+"chnöilen",
+1
+]
+],
+"grc:112": [
+[
+"syt ohni gott gsi",
+1
+]
+],
+"grc:1121": [
+[
+"däm won gschribe het",
+1
+],
+[
+"bscheid i de schrifte",
+1
+]
+],
+"grc:1122": [
+[
+"schriftgelehrte",
+1
+]
+],
+"grc:1124": [
+[
+"schrift",
+9
+],
+[
+"schrifte",
+1
+],
+[
+"was i der schrift steit",
+1
+],
+[
+"schrift wo seit",
+1
+]
+],
+"grc:1125": [
+[
+"gschribe",
+5
+],
+[
+"s gschribe",
+2
+],
+[
+"gschribe het",
+1
+],
+[
+"gschriben",
+1
+],
+[
+"het gschribe",
+1
+],
+[
+"und het gschribe",
+1
+],
+[
+"und gschribe",
+1
+],
+[
+"steit gschribe",
+1
+]
+],
+"grc:1131": [
+[
+"ne abzoge gha",
+1
+]
+],
+"grc:1135": [
+[
+"frou",
+21
+],
+[
+"froue",
+3
+],
+[
+"e frou",
+2
+],
+[
+"samaritanerin",
+2
+],
+[
+"nere frou",
+1
+],
+[
+"froue underziet nech",
+1
+]
+],
+"grc:1138": [
+[
+"vom david",
+1
+],
+[
+"der david",
+1
+]
+],
+"grc:1139": [
+[
+"wo vo mene böse geischt bsässe isch",
+1
+]
+],
+"grc:114": [
+[
+"verachtet",
+1
+]
+],
+"grc:1140": [
+[
+"e böse geischt",
+4
+],
+[
+"böse geischt",
+1
+],
+[
+"ne böse geischt",
+1
+]
+],
+"grc:1145": [
+[
+"het briegget",
+1
+]
+],
+"grc:1147": [
+[
+"finger",
+2
+],
+[
+"em finger",
+1
+]
+],
+"grc:1161": [
+[
+"aber",
+97
+],
+[
+"und",
+12
+],
+[
+"da",
+4
+],
+[
+"nei",
+4
+],
+[
+"nämlech",
+3
+],
+[
+"o",
+2
+],
+[
+"zwar",
+1
+],
+[
+"scho",
+1
+]
+],
+"grc:1162": [
+[
+"bitte",
+1
+],
+[
+"bittet",
+1
+]
+],
+"grc:1163": [
+[
+"mues",
+4
+],
+[
+"müesse",
+2
+],
+[
+"müesst",
+1
+],
+[
+"het müesse",
+1
+],
+[
+"mües",
+1
+],
+[
+"müess",
+1
+],
+[
+"s bruucht",
+1
+]
+],
+"grc:1166": [
+[
+"zeig",
+2
+],
+[
+"zeigsch du",
+1
+],
+[
+"zeigt",
+1
+],
+[
+"er zeigt",
+1
+],
+[
+"han i zeigt",
+1
+],
+[
+"het er zeigt",
+1
+]
+],
+"grc:1168": [
+[
+"angscht ha",
+1
+]
+],
+"grc:1173": [
+[
+"es znacht",
+1
+],
+[
+"am znacht",
+1
+],
+[
+"ässe",
+1
+],
+[
+"znacht",
+1
+]
+],
+"grc:1178": [
+[
+"füfzäh",
+1
+]
+],
+"grc:1182": [
+[
+"am vieri",
+1
+]
+],
+"grc:1188": [
+[
+"rächte",
+2
+],
+[
+"rächts",
+1
+]
+],
+"grc:1194": [
+[
+"schlasch du",
+1
+]
+],
+"grc:1198": [
+[
+"wo gfangen isch",
+1
+],
+[
+"gfange bi",
+1
+]
+],
+"grc:1204": [
+[
+"chumm",
+1
+]
+],
+"grc:1205": [
+[
+"chömet",
+2
+]
+],
+"grc:1208": [
+[
+"zum zwöite mal no einisch",
+1
+],
+[
+"zwöite",
+1
+],
+[
+"zwöits mal",
+1
+],
+[
+"ds zwöite mal",
+1
+]
+],
+"grc:1209": [
+[
+"hei ufgno",
+1
+],
+[
+"nät",
+1
+]
+],
+"grc:1210": [
+[
+"yglyret",
+2
+],
+[
+"gfesslet",
+2
+]
+],
+"grc:1220": [
+[
+"für silbermünze",
+1
+],
+[
+"silbermünze",
+1
+]
+],
+"grc:1223": [
+[
+"dür",
+28
+],
+[
+"wäge",
+17
+],
+[
+"drum",
+15
+],
+[
+"wiso",
+5
+],
+[
+"wil",
+4
+],
+[
+"us",
+2
+],
+[
+"wen er ghört",
+1
+],
+[
+"wäge n",
+1
+]
+],
+"grc:1228": [
+[
+"tüüfel",
+3
+],
+[
+"e tüüfel",
+1
+],
+[
+"der tüüfel",
+1
+]
+],
+"grc:123": [
+[
+"ufer",
+1
+]
+],
+"grc:1239": [
+[
+"se verteilt",
+1
+]
+],
+"grc:1241": [
+[
+"bindet um",
+1
+],
+[
+"er umbunde",
+1
+],
+[
+"het er aagleit und der gurt umta",
+1
+]
+],
+"grc:1242": [
+[
+"bünd",
+1
+]
+],
+"grc:1247": [
+[
+"het bedienet",
+1
+],
+[
+"wott diene",
+1
+],
+[
+"dienet",
+1
+]
+],
+"grc:1248": [
+[
+"im dienscht",
+1
+]
+],
+"grc:1249": [
+[
+"diener",
+5
+]
+],
+"grc:1250": [
+[
+"zwöihundert",
+2
+]
+],
+"grc:1266": [
+[
+"si hei verteilt",
+1
+]
+],
+"grc:1271": [
+[
+"gedanke",
+1
+],
+[
+"irem verstand",
+1
+]
+],
+"grc:1287": [
+[
+"verströite",
+1
+]
+],
+"grc:129": [
+[
+"bluet",
+9
+]
+],
+"grc:1290": [
+[
+"jude wo verströit wohne",
+1
+]
+],
+"grc:1304": [
+[
+"isch er e zytlang bblibe",
+1
+]
+],
+"grc:1318": [
+[
+"glehrt",
+1
+]
+],
+"grc:1319": [
+[
+"neren andere lehr",
+1
+]
+],
+"grc:1320": [
+[
+"meischter",
+6
+],
+[
+"lehrer",
+2
+],
+[
+"als lehrer",
+1
+]
+],
+"grc:1321": [
+[
+"won er glehrt het",
+3
+],
+[
+"het aafa lehre",
+1
+],
+[
+"lehre",
+1
+],
+[
+"het glehrt",
+1
+],
+[
+"glehrt het",
+1
+],
+[
+"wosch belehre",
+1
+],
+[
+"lehrt",
+1
+],
+[
+"ha glehrt",
+1
+]
+],
+"grc:1322": [
+[
+"lehr",
+2
+],
+[
+"was lehre",
+1
+]
+],
+"grc:1324": [
+[
+"didymus",
+3
+]
+],
+"grc:1325": [
+[
+"du ggä hesch",
+12
+],
+[
+"het ggä",
+8
+],
+[
+"git",
+7
+],
+[
+"gib",
+5
+],
+[
+"ggä het",
+4
+],
+[
+"het er ggä",
+3
+],
+[
+"er ggä het",
+3
+],
+[
+"gibe",
+3
+]
+],
+"grc:1326": [
+[
+"het höchi wälle gschlage",
+1
+]
+],
+"grc:1330": [
+[
+"düre",
+1
+],
+[
+"geng mues cho",
+1
+]
+],
+"grc:1342": [
+[
+"grächt",
+2
+],
+[
+"grächte",
+1
+],
+[
+"rächt",
+1
+]
+],
+"grc:1343": [
+[
+"d grächtigkeit",
+2
+],
+[
+"grächtigkeit",
+2
+],
+[
+"der grächtigkeit",
+1
+]
+],
+"grc:1350": [
+[
+"netz",
+4
+]
+],
+"grc:1352": [
+[
+"drum",
+5
+]
+],
+"grc:137": [
+[
+"änon",
+1
+]
+],
+"grc:1372": [
+[
+"het durscht",
+2
+],
+[
+"überchunt durscht",
+1
+],
+[
+"i durscht meh ha",
+1
+],
+[
+"durscht het",
+1
+],
+[
+"i ha durscht",
+1
+]
+],
+"grc:1377": [
+[
+"hei verfolget",
+1
+],
+[
+"si verfolget",
+1
+],
+[
+"so wärde si verfolge",
+1
+]
+],
+"grc:1378": [
+[
+"und vorschrifte",
+1
+]
+],
+"grc:1380": [
+[
+"meinet",
+2
+],
+[
+"hei gmeint",
+2
+],
+[
+"meinet öppe",
+1
+],
+[
+"si hei gmeint",
+1
+],
+[
+"meint er",
+1
+],
+[
+"meint",
+1
+]
+],
+"grc:1381": [
+[
+"und prüefet",
+1
+]
+],
+"grc:1388": [
+[
+"falschs",
+1
+]
+],
+"grc:1390": [
+[
+"gschänk",
+1
+]
+],
+"grc:1391": [
+[
+"herrlechkeit",
+12
+],
+[
+"ehr",
+10
+],
+[
+"d herrlechkeit",
+1
+],
+[
+"d ehr",
+1
+],
+[
+"herrlechi",
+1
+],
+[
+"vo herrlechkeit",
+1
+],
+[
+"und herrlech",
+1
+]
+],
+"grc:1392": [
+[
+"isch verherrlecht",
+2
+],
+[
+"verherrlech",
+2
+],
+[
+"i sy herrlechkeit ufgno gsi isch",
+1
+],
+[
+"würd ehr gä",
+1
+],
+[
+"isch s wo ehr git",
+1
+],
+[
+"söll verherrlecht wärde",
+1
+],
+[
+"i sy herrlechkeit ufgno worden isch",
+1
+],
+[
+"i sy herrlechkeit ufgno wird",
+1
+]
+],
+"grc:1398": [
+[
+"sy sy sklav gsi",
+1
+],
+[
+"dienet dienet",
+1
+]
+],
+"grc:1401": [
+[
+"chnächte",
+4
+],
+[
+"chnächt",
+3
+],
+[
+"e sklav",
+2
+],
+[
+"e chnächt",
+2
+],
+[
+"sklave",
+2
+],
+[
+"er sklav isch",
+1
+]
+],
+"grc:1410": [
+[
+"cha",
+16
+],
+[
+"chöit",
+7
+],
+[
+"cha de",
+3
+],
+[
+"chöit dihr",
+3
+],
+[
+"chan er",
+2
+],
+[
+"er cha",
+1
+],
+[
+"dihr chöit",
+1
+],
+[
+"chönnt er",
+1
+]
+],
+"grc:1411": [
+[
+"chraft",
+4
+],
+[
+"macht",
+1
+]
+],
+"grc:1417": [
+[
+"zwee",
+11
+],
+[
+"zwöi",
+3
+],
+[
+"zwene",
+1
+]
+],
+"grc:142": [
+[
+"nimm",
+2
+],
+[
+"si hei furtgno",
+2
+],
+[
+"wägnimmt",
+1
+],
+[
+"nät ewägg",
+1
+],
+[
+"het gno",
+1
+],
+[
+"trage",
+1
+],
+[
+"nimm s",
+1
+],
+[
+"hei si ufgläse",
+1
+]
+],
+"grc:1427": [
+[
+"zwölf",
+6
+]
+],
+"grc:1431": [
+[
+"schänkt",
+1
+],
+[
+"das isch es gschänk",
+1
+],
+[
+"se usteilt",
+1
+]
+],
+"grc:1432": [
+[
+"ohni grund",
+1
+]
+],
+"grc:1435": [
+[
+"es isch gschänk",
+1
+]
+],
+"grc:1437": [
+[
+"we",
+44
+],
+[
+"wen",
+6
+],
+[
+"we n",
+4
+],
+[
+"ohni dass",
+1
+],
+[
+"wär",
+1
+],
+[
+"wo",
+1
+]
+],
+"grc:1438": [
+[
+"sech sälber",
+7
+],
+[
+"sich sälber",
+5
+],
+[
+"sech",
+5
+],
+[
+"nech",
+3
+],
+[
+"sich",
+2
+],
+[
+"sich uus",
+2
+],
+[
+"sy",
+2
+],
+[
+"zunenand",
+1
+]
+],
+"grc:1442": [
+[
+"eis",
+1
+]
+],
+"grc:1447": [
+[
+"uf hebräisch",
+5
+]
+],
+"grc:1451": [
+[
+"nache",
+3
+],
+[
+"nach bi",
+2
+],
+[
+"i der neechi vo",
+1
+],
+[
+"nach",
+1
+],
+[
+"nach a",
+1
+],
+[
+"gäge zue",
+1
+],
+[
+"nid wyt",
+1
+],
+[
+"grad i der neechi",
+1
+]
+],
+"grc:1453": [
+[
+"uferweckt het",
+2
+],
+[
+"stellen i wider uuf",
+1
+],
+[
+"wosch wider ufstelle",
+1
+],
+[
+"du uferweckt worden isch",
+1
+],
+[
+"stand uf",
+1
+],
+[
+"uferweckt",
+1
+],
+[
+"chunt",
+1
+],
+[
+"isch si ufgstande",
+1
+]
+],
+"grc:1456": [
+[
+"tämpelweihfescht",
+1
+]
+],
+"grc:1473": [
+[
+"mi",
+142
+],
+[
+"i",
+126
+],
+[
+"mir",
+102
+],
+[
+"my",
+28
+],
+[
+"mym",
+24
+],
+[
+"mer",
+22
+],
+[
+"üüs",
+20
+],
+[
+"mys",
+18
+]
+],
+"grc:1484": [
+[
+"volk",
+5
+],
+[
+"heide",
+4
+],
+[
+"heide syt gsi",
+1
+]
+],
+"grc:1485": [
+[
+"der bruuch",
+1
+]
+],
+"grc:1487": [
+[
+"we",
+26
+],
+[
+"wen",
+5
+],
+[
+"nume",
+3
+],
+[
+"als",
+2
+],
+[
+"hei",
+2
+],
+[
+"we scho",
+1
+],
+[
+"we also",
+1
+],
+[
+"we n",
+1
+]
+],
+"grc:1491": [
+[
+"gstalt",
+1
+]
+],
+"grc:1492": [
+[
+"mir wüsse",
+7
+],
+[
+"i weis",
+7
+],
+[
+"het gwüsst",
+6
+],
+[
+"wüsset",
+5
+],
+[
+"du weisch",
+4
+],
+[
+"wüsse",
+4
+],
+[
+"weis",
+4
+],
+[
+"dihr gchennet",
+3
+]
+],
+"grc:1496": [
+[
+"nüüt anders als e götzediener",
+1
+]
+],
+"grc:150": [
+[
+"so schandbar",
+1
+]
+],
+"grc:1501": [
+[
+"füfezwänzg",
+1
+]
+],
+"grc:151": [
+[
+"wüeschti rede",
+1
+]
+],
+"grc:1510": [
+[
+"isch",
+111
+],
+[
+"isch gsi",
+37
+],
+[
+"bi",
+24
+],
+[
+"bisch",
+20
+],
+[
+"sy",
+16
+],
+[
+"i bi",
+11
+],
+[
+"es isch",
+9
+],
+[
+"er isch",
+9
+]
+],
+"grc:1515": [
+[
+"fride",
+8
+],
+[
+"fride syg",
+3
+],
+[
+"der fride",
+1
+],
+[
+"der fride o",
+1
+],
+[
+"fride wünschen i",
+1
+]
+],
+"grc:1519": [
+[
+"i",
+57
+],
+[
+"a",
+49
+],
+[
+"uf",
+21
+],
+[
+"für",
+16
+],
+[
+"zu",
+9
+],
+[
+"zum",
+9
+],
+[
+"nach",
+4
+],
+[
+"zur",
+3
+]
+],
+"grc:1520": [
+[
+"eine",
+15
+],
+[
+"eis",
+10
+],
+[
+"ei",
+8
+],
+[
+"erschte tag",
+2
+],
+[
+"eim einzige",
+2
+],
+[
+"einzelne",
+2
+],
+[
+"nüüt",
+1
+],
+[
+"und er isch doch eine gsi",
+1
+]
+],
+"grc:1521": [
+[
+"mit ynegno",
+1
+]
+],
+"grc:1525": [
+[
+"ynegeit",
+3
+],
+[
+"isch ynegange",
+3
+],
+[
+"zrügg",
+1
+],
+[
+"ynecho",
+1
+],
+[
+"chöit jitz ärne",
+1
+],
+[
+"er geit y",
+1
+],
+[
+"isch gfahre",
+1
+],
+[
+"sy ynegange",
+1
+]
+],
+"grc:1534": [
+[
+"drufabe",
+2
+],
+[
+"nachär",
+1
+]
+],
+"grc:1535": [
+[
+"öb",
+1
+],
+[
+"oder",
+1
+]
+],
+"grc:1537": [
+[
+"vo",
+80
+],
+[
+"us",
+36
+],
+[
+"vom",
+25
+],
+[
+"under",
+3
+],
+[
+"es paar vo",
+3
+],
+[
+"zur",
+2
+],
+[
+"vo aa",
+2
+],
+[
+"zu",
+2
+]
+],
+"grc:1538": [
+[
+"jede",
+6
+],
+[
+"für jede",
+1
+],
+[
+"jedem",
+1
+],
+[
+"jedes",
+1
+]
+],
+"grc:154": [
+[
+"dihr bittet",
+3
+],
+[
+"chunsch derzue z höische",
+1
+],
+[
+"de hättisch bbätte",
+1
+],
+[
+"du bittisch",
+1
+],
+[
+"de bittet um",
+1
+],
+[
+"dihr ne drum bittet",
+1
+],
+[
+"heit dihr bbätte",
+1
+],
+[
+"bittet",
+1
+]
+],
+"grc:1540": [
+[
+"hundert",
+1
+],
+[
+"hundertdrüefüfzg",
+1
+]
+],
+"grc:1544": [
+[
+"und het usegjagt",
+1
+],
+[
+"dä schicken i",
+1
+],
+[
+"si hei usegheit",
+1
+],
+[
+"si usegheit hei",
+1
+],
+[
+"er usegla het",
+1
+],
+[
+"wird usegjagt",
+1
+]
+],
+"grc:156": [
+[
+"schuld",
+3
+]
+],
+"grc:1563": [
+[
+"dert",
+21
+],
+[
+"dert häre",
+1
+]
+],
+"grc:1564": [
+[
+"vo dert",
+2
+]
+],
+"grc:1565": [
+[
+"dä",
+22
+],
+[
+"är",
+10
+],
+[
+"däm",
+7
+],
+[
+"si",
+6
+],
+[
+"er",
+6
+],
+[
+"die",
+4
+],
+[
+"dere",
+3
+],
+[
+"är sälber",
+2
+]
+],
+"grc:1573": [
+[
+"gät uuf",
+1
+]
+],
+"grc:1574": [
+[
+"si dürstoche hei",
+1
+]
+],
+"grc:1577": [
+[
+"gmeind",
+9
+]
+],
+"grc:1586": [
+[
+"han usgläse",
+1
+],
+[
+"i usgläse ha",
+1
+],
+[
+"heit usgläse",
+1
+],
+[
+"ha usgläse",
+1
+],
+[
+"usgläse ha",
+1
+],
+[
+"het er usgläse",
+1
+]
+],
+"grc:1591": [
+[
+"abtröchnet",
+2
+],
+[
+"se abztröchne",
+1
+]
+],
+"grc:1593": [
+[
+"isch verschwunde gsi",
+1
+]
+],
+"grc:1607": [
+[
+"usechöme",
+1
+],
+[
+"usgeit",
+1
+],
+[
+"söll cho",
+1
+]
+],
+"grc:161": [
+[
+"gfangeni",
+1
+]
+],
+"grc:1614": [
+[
+"de streckisch uus",
+1
+]
+],
+"grc:162": [
+[
+"het mit sech gfüert",
+1
+]
+],
+"grc:1623": [
+[
+"am zwölfi",
+1
+],
+[
+"zwölfi",
+1
+]
+],
+"grc:1625": [
+[
+"er git z ässe",
+1
+],
+[
+"erziet",
+1
+]
+],
+"grc:1632": [
+[
+"het er usgschüttet",
+1
+]
+],
+"grc:1636": [
+[
+"ölbärg",
+1
+]
+],
+"grc:1640": [
+[
+"schlächter",
+1
+]
+],
+"grc:1642": [
+[
+"mues weniger wärde",
+1
+]
+],
+"grc:1643": [
+[
+"wo si gruederet hei gha",
+1
+]
+],
+"grc:1647": [
+[
+"allerchlynschte",
+1
+]
+],
+"grc:165": [
+[
+"geng",
+6
+],
+[
+"nimmer",
+3
+],
+[
+"alli ewigkeit",
+2
+],
+[
+"d wält steit",
+1
+],
+[
+"wältzyt",
+1
+],
+[
+"s der bruuch isch",
+1
+],
+[
+"zyte",
+1
+],
+[
+"ewige zyte",
+1
+]
+],
+"grc:1651": [
+[
+"a tag chöme",
+1
+],
+[
+"cha bewyse",
+1
+],
+[
+"wird d ouge uftue",
+1
+],
+[
+"bringet se a ds liecht",
+1
+],
+[
+"wo ufdeckt wird",
+1
+]
+],
+"grc:1656": [
+[
+"erbarme",
+1
+]
+],
+"grc:1658": [
+[
+"frei",
+3
+]
+],
+"grc:1659": [
+[
+"macht frei",
+1
+],
+[
+"frei macht",
+1
+]
+],
+"grc:166": [
+[
+"ewige",
+16
+],
+[
+"ewigs",
+1
+]
+],
+"grc:167": [
+[
+"dräck",
+1
+],
+[
+"vo dräck",
+1
+]
+],
+"grc:1670": [
+[
+"zieht",
+1
+],
+[
+"de zieh n i",
+1
+],
+[
+"er zieht",
+1
+],
+[
+"yzie",
+1
+],
+[
+"het zoge",
+1
+]
+],
+"grc:1672": [
+[
+"grieche",
+3
+]
+],
+"grc:1676": [
+[
+"und griechisch",
+1
+]
+],
+"grc:1679": [
+[
+"öiji hoffnig gsetzt heit",
+1
+]
+],
+"grc:1680": [
+[
+"hoffnig",
+2
+],
+[
+"dihr chöit hoffe",
+1
+]
+],
+"grc:1683": [
+[
+"mir uus",
+5
+],
+[
+"mir sälber",
+3
+],
+[
+"mi sälber",
+3
+],
+[
+"mir",
+2
+],
+[
+"mi",
+2
+],
+[
+"mer",
+1
+]
+],
+"grc:1684": [
+[
+"sy gstige",
+2
+],
+[
+"gstige",
+1
+]
+],
+"grc:1689": [
+[
+"won er gseh het",
+1
+],
+[
+"aagluegt",
+1
+]
+],
+"grc:169": [
+[
+"im dräck läbt",
+1
+]
+],
+"grc:1690": [
+[
+"isch er tief bewegt gsi",
+1
+],
+[
+"wo s ne packt het",
+1
+]
+],
+"grc:1699": [
+[
+"mys",
+10
+],
+[
+"my",
+9
+],
+[
+"myni",
+5
+],
+[
+"mym",
+3
+],
+[
+"myne",
+3
+],
+[
+"my eigete",
+2
+],
+[
+"mir ghört",
+2
+],
+[
+"myns",
+2
+]
+],
+"grc:1705": [
+[
+"si satt sy gsi",
+1
+]
+],
+"grc:1712": [
+[
+"gschäftshuus",
+1
+]
+],
+"grc:1715": [
+[
+"über",
+2
+],
+[
+"vor här",
+2
+],
+[
+"vor",
+1
+]
+],
+"grc:1718": [
+[
+"zeige",
+2
+]
+],
+"grc:1720": [
+[
+"het er se aaghuucht",
+1
+]
+],
+"grc:1722": [
+[
+"i",
+145
+],
+[
+"im",
+40
+],
+[
+"a",
+24
+],
+[
+"am",
+20
+],
+[
+"z",
+14
+],
+[
+"mit",
+9
+],
+[
+"bi",
+8
+],
+[
+"dür",
+6
+]
+],
+"grc:173": [
+[
+"dorne",
+1
+]
+],
+"grc:1731": [
+[
+"er zeige",
+1
+]
+],
+"grc:174": [
+[
+"dornechranz",
+1
+]
+],
+"grc:1741": [
+[
+"herrlech",
+1
+]
+],
+"grc:1743": [
+[
+"wärdet starch",
+1
+]
+],
+"grc:1746": [
+[
+"leget aa",
+2
+],
+[
+"aalege",
+1
+]
+],
+"grc:175": [
+[
+"kei frucht bringe",
+1
+]
+],
+"grc:1753": [
+[
+"die chraft isch di glychi",
+1
+],
+[
+"mächtigi",
+1
+],
+[
+"schaffet mit",
+1
+]
+],
+"grc:1754": [
+[
+"so lat la gscheh",
+1
+],
+[
+"er het la würke",
+1
+],
+[
+"am wärk isch",
+1
+],
+[
+"würkt",
+1
+]
+],
+"grc:1759": [
+[
+"hie",
+1
+],
+[
+"hie häre",
+1
+]
+],
+"grc:1763": [
+[
+"jahr",
+3
+]
+],
+"grc:1775": [
+[
+"einigkeit",
+2
+]
+],
+"grc:1779": [
+[
+"we si öpper begrabe",
+1
+]
+],
+"grc:1780": [
+[
+"begräbnis",
+1
+]
+],
+"grc:1781": [
+[
+"het befole",
+1
+],
+[
+"wo uftreit het",
+1
+],
+[
+"befile",
+1
+],
+[
+"befilen i",
+1
+]
+],
+"grc:1782": [
+[
+"vo hie",
+2
+],
+[
+"da",
+1
+],
+[
+"vo hie furt",
+1
+],
+[
+"uf jeder syte eine",
+1
+]
+],
+"grc:1785": [
+[
+"gebot",
+5
+],
+[
+"uftrag",
+2
+],
+[
+"befähl",
+1
+],
+[
+"der uftrag",
+1
+],
+[
+"e vorschrift",
+1
+],
+[
+"mit gebot",
+1
+],
+[
+"ds gebot",
+1
+]
+],
+"grc:1794": [
+[
+"zämegrugelet",
+1
+]
+],
+"grc:1799": [
+[
+"vor",
+1
+]
+],
+"grc:18": [
+[
+"guets",
+3
+],
+[
+"e guete",
+1
+],
+[
+"gueti",
+1
+],
+[
+"rächts",
+1
+],
+[
+"wo guet isch",
+1
+]
+],
+"grc:1803": [
+[
+"sächs",
+2
+],
+[
+"sächsevierzg",
+1
+]
+],
+"grc:1805": [
+[
+"nützet uus",
+1
+]
+],
+"grc:1806": [
+[
+"füert use",
+1
+]
+],
+"grc:1831": [
+[
+"isch usecho",
+4
+],
+[
+"isch useggange",
+2
+],
+[
+"isch er useggange",
+2
+],
+[
+"ga",
+1
+],
+[
+"da sy si usecho",
+1
+],
+[
+"isch er furt",
+1
+],
+[
+"sy si ggange",
+1
+],
+[
+"bi usggange",
+1
+]
+],
+"grc:1832": [
+[
+"darfsch",
+1
+],
+[
+"dörfe",
+1
+]
+],
+"grc:1833": [
+[
+"z frage",
+1
+]
+],
+"grc:1834": [
+[
+"het ne üüs bekannt gmacht",
+1
+]
+],
+"grc:1840": [
+[
+"söllet dihr imstand sy",
+1
+]
+],
+"grc:1849": [
+[
+"d vollmacht",
+6
+],
+[
+"ds rächt",
+1
+],
+[
+"vollmacht",
+1
+],
+[
+"gwalt",
+1
+],
+[
+"wo macht het",
+1
+],
+[
+"gwalte",
+1
+],
+[
+"mächt",
+1
+]
+],
+"grc:1852": [
+[
+"ufzwecke",
+1
+]
+],
+"grc:1854": [
+[
+"use",
+2
+],
+[
+"dusse",
+2
+],
+[
+"furt",
+1
+]
+],
+"grc:1859": [
+[
+"fescht",
+16
+],
+[
+"loubhüttefescht",
+1
+]
+],
+"grc:1860": [
+[
+"verheissig",
+2
+],
+[
+"wo gott versproche het",
+1
+],
+[
+"ne verheissig",
+1
+]
+],
+"grc:1868": [
+[
+"globet wird",
+2
+],
+[
+"und das alls globet wird",
+1
+]
+],
+"grc:1869": [
+[
+"lueget uf",
+1
+],
+[
+"ufgluegt",
+1
+],
+[
+"het ufglüpft",
+1
+],
+[
+"het er ufegluegt",
+1
+]
+],
+"grc:1883": [
+[
+"über",
+2
+]
+],
+"grc:1887": [
+[
+"tag druuf",
+4
+],
+[
+"andere tag",
+1
+]
+],
+"grc:1888": [
+[
+"grad",
+1
+]
+],
+"grc:189": [
+[
+"bricht",
+1
+]
+],
+"grc:1893": [
+[
+"wil",
+1
+]
+],
+"grc:1899": [
+[
+"ersch nachär",
+1
+]
+],
+"grc:19": [
+[
+"güeti",
+1
+]
+],
+"grc:190": [
+[
+"chumm mit",
+3
+],
+[
+"sy nacheggange",
+2
+],
+[
+"nachecho",
+2
+],
+[
+"ihm nachechöme",
+1
+],
+[
+"nacheggange sy",
+1
+],
+[
+"es sy nachegloffe",
+1
+],
+[
+"folget",
+1
+],
+[
+"loufen nache",
+1
+]
+],
+"grc:1903": [
+[
+"mantel",
+1
+]
+],
+"grc:1904": [
+[
+"no chöme",
+1
+]
+],
+"grc:1905": [
+[
+"fraget sälber",
+1
+],
+[
+"het er gfragt",
+1
+]
+],
+"grc:1909": [
+[
+"uf",
+17
+],
+[
+"a",
+7
+],
+[
+"über",
+3
+],
+[
+"am",
+3
+],
+[
+"um",
+2
+],
+[
+"grad denn",
+1
+],
+[
+"bim",
+1
+],
+[
+"zum",
+1
+]
+],
+"grc:191": [
+[
+"hei ghört",
+5
+],
+[
+"dihr heit ghört",
+4
+],
+[
+"ghört het",
+3
+],
+[
+"wo ghört het",
+3
+],
+[
+"ghöre",
+3
+],
+[
+"das ghört hei",
+2
+],
+[
+"ghört hei",
+2
+],
+[
+"uf lost",
+2
+]
+],
+"grc:1911": [
+[
+"het gleit",
+2
+]
+],
+"grc:1919": [
+[
+"irdische",
+1
+]
+],
+"grc:1922": [
+[
+"dihr rächt lehret gchenne",
+1
+],
+[
+"i erkenntnis",
+1
+]
+],
+"grc:1931": [
+[
+"söll underga",
+1
+]
+],
+"grc:1939": [
+[
+"glüscht",
+2
+],
+[
+"glüscht druf het",
+1
+]
+],
+"grc:1944": [
+[
+"verfluecht",
+1
+]
+],
+"grc:1945": [
+[
+"isch gläge",
+1
+],
+[
+"druff",
+1
+]
+],
+"grc:1951": [
+[
+"heisst",
+1
+]
+],
+"grc:1961": [
+[
+"si geng wider hei",
+1
+]
+],
+"grc:199": [
+[
+"gnau",
+1
+]
+],
+"grc:1994": [
+[
+"chehrt sech um",
+1
+]
+],
+"grc:2007": [
+[
+"gstriche",
+1
+],
+[
+"er het gleit",
+1
+],
+[
+"und nen gsetzt",
+1
+]
+],
+"grc:2010": [
+[
+"het s erloubt",
+1
+]
+],
+"grc:2017": [
+[
+"lüüchtet",
+1
+]
+],
+"grc:2024": [
+[
+"wo ne versorget",
+1
+]
+],
+"grc:2025": [
+[
+"het dermit ygribe",
+1
+]
+],
+"grc:2026": [
+[
+"dihr syt ufbbouet",
+1
+]
+],
+"grc:203": [
+[
+"unbeschnitteni",
+1
+]
+],
+"grc:2032": [
+[
+"himmlische wält",
+5
+],
+[
+"himmlische",
+1
+]
+],
+"grc:2038": [
+[
+"schaffe",
+2
+],
+[
+"ta",
+1
+],
+[
+"schaffet",
+1
+],
+[
+"müejet nech",
+1
+],
+[
+"mer tüe",
+1
+],
+[
+"tuesch du",
+1
+],
+[
+"tue",
+1
+],
+[
+"und mache",
+1
+]
+],
+"grc:2039": [
+[
+"si trybe",
+1
+]
+],
+"grc:204": [
+[
+"der eckstei",
+1
+]
+],
+"grc:2041": [
+[
+"wärk",
+21
+],
+[
+"tate",
+2
+],
+[
+"gmacht hei",
+1
+],
+[
+"won tuet",
+1
+],
+[
+"äbe wärk",
+1
+],
+[
+"wo macht",
+1
+],
+[
+"was ta het",
+1
+],
+[
+"was",
+1
+]
+],
+"grc:2045": [
+[
+"dihr erforschet",
+1
+],
+[
+"lueg nache",
+1
+]
+],
+"grc:2046": [
+[
+"han i gseit",
+2
+],
+[
+"hesch du gseit",
+1
+],
+[
+"het gredt",
+1
+],
+[
+"s gseit het",
+1
+],
+[
+"han i s gseit",
+1
+]
+],
+"grc:2048": [
+[
+"wüeschti",
+4
+],
+[
+"einsamkeit",
+1
+]
+],
+"grc:2059": [
+[
+"heisst übersetzt",
+2
+]
+],
+"grc:2064": [
+[
+"chunt",
+38
+],
+[
+"isch cho",
+11
+],
+[
+"cho",
+8
+],
+[
+"cho isch",
+7
+],
+[
+"härecho",
+5
+],
+[
+"es chunt",
+4
+],
+[
+"sy cho",
+4
+],
+[
+"cho sy",
+4
+]
+],
+"grc:2065": [
+[
+"si hei gfragt",
+3
+],
+[
+"hei bbätte",
+3
+],
+[
+"hei gfragt",
+2
+],
+[
+"bitte",
+2
+],
+[
+"fragt",
+2
+],
+[
+"i bitte",
+2
+],
+[
+"z frage",
+1
+],
+[
+"hei si gfragt",
+1
+]
+],
+"grc:2078": [
+[
+"letschte",
+8
+]
+],
+"grc:2080": [
+[
+"dinne",
+1
+],
+[
+"innere",
+1
+]
+],
+"grc:2087": [
+[
+"ne anderi",
+1
+],
+[
+"i früechere",
+1
+]
+],
+"grc:2089": [
+[
+"no",
+6
+],
+[
+"nume no",
+1
+],
+[
+"no no",
+1
+]
+],
+"grc:2090": [
+[
+"parat mache",
+1
+],
+[
+"parat gmacht ha",
+1
+]
+],
+"grc:2091": [
+[
+"syt parat",
+1
+]
+],
+"grc:2092": [
+[
+"grad rächt",
+1
+]
+],
+"grc:2094": [
+[
+"jahr",
+2
+],
+[
+"jahr alt",
+1
+]
+],
+"grc:2095": [
+[
+"guet",
+1
+]
+],
+"grc:2097": [
+[
+"und het verchündet",
+1
+],
+[
+"i darf di gueti botschaft bringe",
+1
+]
+],
+"grc:2098": [
+[
+"gueti botschaft",
+3
+],
+[
+"guete botschaft",
+1
+]
+],
+"grc:2099": [
+[
+"als evangelischte",
+1
+]
+],
+"grc:21": [
+[
+"nech fröie",
+1
+],
+[
+"het sech gfröit",
+1
+]
+],
+"grc:2101": [
+[
+"gfallt",
+1
+]
+],
+"grc:2107": [
+[
+"und het s gfalle",
+1
+],
+[
+"s gfalle het",
+1
+]
+],
+"grc:2112": [
+[
+"uf der stell",
+2
+],
+[
+"grad druuf",
+1
+]
+],
+"grc:2116": [
+[
+"machet gredi",
+1
+]
+],
+"grc:2117": [
+[
+"grad",
+1
+],
+[
+"grad sofort",
+1
+],
+[
+"sofort",
+1
+]
+],
+"grc:2127": [
+[
+"gsägnet isch",
+1
+],
+[
+"het gsägnet",
+1
+]
+],
+"grc:2128": [
+[
+"mir lobe",
+1
+]
+],
+"grc:2129": [
+[
+"säge",
+1
+]
+],
+"grc:2133": [
+[
+"guetem wille",
+1
+]
+],
+"grc:2147": [
+[
+"finde",
+5
+],
+[
+"trifft",
+2
+],
+[
+"mir hei gfunde",
+2
+],
+[
+"findet",
+2
+],
+[
+"er trifft",
+1
+],
+[
+"het er aatroffe",
+1
+],
+[
+"wo si gfunde hei",
+1
+],
+[
+"won er gfunde het",
+1
+]
+],
+"grc:2155": [
+[
+"und barmhärzig",
+1
+]
+],
+"grc:2160": [
+[
+"zwöideutigi spässe",
+1
+]
+],
+"grc:2168": [
+[
+"het ds dankgebätt gseit",
+1
+],
+[
+"nachdäm ds dankgebätt gseit het",
+1
+],
+[
+"i danke",
+1
+],
+[
+"gott z danke",
+1
+],
+[
+"und danket",
+1
+]
+],
+"grc:2169": [
+[
+"danket",
+1
+]
+],
+"grc:2175": [
+[
+"ihm gfallt guete",
+1
+]
+],
+"grc:218": [
+[
+"speter gsalbet het",
+1
+],
+[
+"het gsalbet",
+1
+]
+],
+"grc:2181": [
+[
+"ephesus",
+1
+]
+],
+"grc:2187": [
+[
+"efraim",
+1
+]
+],
+"grc:2189": [
+[
+"findschaft",
+2
+]
+],
+"grc:2192": [
+[
+"het",
+12
+],
+[
+"dihr heit",
+7
+],
+[
+"i ha",
+6
+],
+[
+"du hesch",
+4
+],
+[
+"dä het",
+4
+],
+[
+"heit dihr",
+4
+],
+[
+"si hei",
+3
+],
+[
+"ha",
+3
+]
+],
+"grc:2193": [
+[
+"bis",
+8
+],
+[
+"solang",
+1
+],
+[
+"wi lang",
+1
+],
+[
+"bevor",
+1
+]
+],
+"grc:2198": [
+[
+"läbt",
+4
+],
+[
+"läbige",
+2
+],
+[
+"dä läbt",
+2
+],
+[
+"läbe",
+2
+],
+[
+"läbigs",
+1
+],
+[
+"läbi",
+1
+],
+[
+"wärde läbe",
+1
+],
+[
+"läbig",
+1
+]
+],
+"grc:2199": [
+[
+"zebedäus",
+1
+]
+],
+"grc:220": [
+[
+"der güggel",
+2
+]
+],
+"grc:2205": [
+[
+"yfer",
+1
+]
+],
+"grc:2212": [
+[
+"dihr wärdet sueche",
+4
+],
+[
+"suechet dihr",
+3
+],
+[
+"suecht",
+2
+],
+[
+"hei gsuecht",
+2
+],
+[
+"dihr suechet",
+2
+],
+[
+"hei welle",
+2
+],
+[
+"weit dihr",
+2
+],
+[
+"wosch",
+1
+]
+],
+"grc:2214": [
+[
+"e stryt",
+1
+]
+],
+"grc:2222": [
+[
+"ds läbe",
+23
+],
+[
+"läbe",
+11
+],
+[
+"vom läbe",
+2
+],
+[
+"wo läbe git",
+1
+]
+],
+"grc:2224": [
+[
+"hesch du gurtet",
+1
+],
+[
+"gurtet",
+1
+]
+],
+"grc:2227": [
+[
+"läbig macht",
+2
+],
+[
+"macht läbig",
+1
+]
+],
+"grc:2228": [
+[
+"oder",
+13
+],
+[
+"und",
+3
+],
+[
+"weder",
+1
+],
+[
+"meh als",
+1
+]
+],
+"grc:2235": [
+[
+"scho",
+14
+],
+[
+"no",
+1
+],
+[
+"jitz",
+1
+]
+],
+"grc:2240": [
+[
+"isch cho",
+1
+],
+[
+"cho isch",
+1
+],
+[
+"chunt",
+1
+],
+[
+"bi jitz da",
+1
+]
+],
+"grc:2243": [
+[
+"der elija",
+2
+]
+],
+"grc:2244": [
+[
+"alt gnue",
+2
+],
+[
+"vo der grössi",
+1
+]
+],
+"grc:2246": [
+[
+"sunne",
+1
+]
+],
+"grc:2247": [
+[
+"negel",
+2
+]
+],
+"grc:225": [
+[
+"wahrheit",
+23
+],
+[
+"d wahrheit",
+5
+],
+[
+"i der wahrheit",
+2
+],
+[
+"vo wahrheit",
+1
+]
+],
+"grc:2250": [
+[
+"tag",
+26
+],
+[
+"tage",
+3
+],
+[
+"e tag",
+2
+],
+[
+"s tag",
+1
+],
+[
+"däm tag",
+1
+]
+],
+"grc:226": [
+[
+"mir wei d wahrheit säge",
+1
+]
+],
+"grc:2260": [
+[
+"weder",
+1
+]
+],
+"grc:2268": [
+[
+"jesaja",
+2
+],
+[
+"der jesaja",
+2
+]
+],
+"grc:227": [
+[
+"wahrhaftig",
+3
+],
+[
+"wahr",
+3
+],
+[
+"d wahrheit",
+2
+],
+[
+"gilt",
+2
+],
+[
+"de gilt",
+1
+],
+[
+"wahri",
+1
+],
+[
+"wahre",
+1
+],
+[
+"gilt glych",
+1
+]
+],
+"grc:228": [
+[
+"wahr",
+3
+],
+[
+"wahre",
+2
+],
+[
+"würklech",
+1
+],
+[
+"stimmt",
+1
+],
+[
+"wahrhaftig",
+1
+],
+[
+"wahri",
+1
+]
+],
+"grc:2281": [
+[
+"see",
+8
+],
+[
+"der see",
+1
+]
+],
+"grc:2282": [
+[
+"pflegt",
+1
+]
+],
+"grc:2288": [
+[
+"tod",
+5
+],
+[
+"der tod",
+2
+],
+[
+"emne tod",
+1
+]
+],
+"grc:2293": [
+[
+"heit guete muet",
+1
+]
+],
+"grc:2296": [
+[
+"verwundere di",
+1
+],
+[
+"si hei sech verwunderet",
+1
+],
+[
+"nech de verwunderet",
+1
+],
+[
+"verwunderet nech",
+1
+],
+[
+"hei sech verwunderet",
+1
+],
+[
+"dihr verwunderet nech drüber",
+1
+]
+],
+"grc:2298": [
+[
+"mi wunder",
+1
+]
+],
+"grc:230": [
+[
+"würklech",
+6
+],
+[
+"rächte",
+1
+]
+],
+"grc:2300": [
+[
+"mir hei gseh",
+1
+],
+[
+"i ha gseh",
+1
+],
+[
+"gseht dass",
+1
+],
+[
+"lueget aa",
+1
+],
+[
+"gseh het",
+1
+],
+[
+"gseh hei",
+1
+]
+],
+"grc:2307": [
+[
+"wille",
+9
+],
+[
+"em wille",
+2
+],
+[
+"wott",
+2
+],
+[
+"gott wott",
+1
+],
+[
+"e wille",
+1
+],
+[
+"het s welle",
+1
+],
+[
+"i wille",
+1
+],
+[
+"hei welle",
+1
+]
+],
+"grc:2309": [
+[
+"er wott",
+2
+],
+[
+"weit dihr",
+2
+],
+[
+"si hei welle",
+2
+],
+[
+"weit",
+2
+],
+[
+"dihr weit",
+2
+],
+[
+"n i wott",
+2
+],
+[
+"het welle",
+1
+],
+[
+"wosch du",
+1
+]
+],
+"grc:2310": [
+[
+"fundamänt",
+1
+]
+],
+"grc:2311": [
+[
+"standet uf ire wi uf emene fundamänt",
+1
+]
+],
+"grc:2316": [
+[
+"gott",
+97
+],
+[
+"vo gott",
+8
+],
+[
+"gottes",
+3
+],
+[
+"götter",
+2
+],
+[
+"sälber gott",
+1
+],
+[
+"gott isch",
+1
+],
+[
+"zu gott",
+1
+],
+[
+"sys",
+1
+]
+],
+"grc:2318": [
+[
+"gott ehrt",
+1
+]
+],
+"grc:232": [
+[
+"ga fische",
+1
+]
+],
+"grc:2323": [
+[
+"gheilt worden isch",
+1
+]
+],
+"grc:2325": [
+[
+"ärnet",
+3
+],
+[
+"für z ärne",
+1
+]
+],
+"grc:2326": [
+[
+"ärn",
+1
+],
+[
+"d ärn",
+1
+]
+],
+"grc:2328": [
+[
+"het sech gwermt",
+2
+],
+[
+"hei sech gwermt",
+1
+]
+],
+"grc:2334": [
+[
+"gseht",
+6
+],
+[
+"gseht dihr",
+3
+],
+[
+"wil si gseh hei",
+1
+],
+[
+"i gseh",
+1
+],
+[
+"gseh si",
+1
+],
+[
+"dihr de gseht",
+1
+],
+[
+"dert gseh",
+1
+],
+[
+"de gseht er",
+1
+]
+],
+"grc:2336": [
+[
+"scheide",
+1
+]
+],
+"grc:2347": [
+[
+"not",
+2
+],
+[
+"mues lyde",
+1
+]
+],
+"grc:2348": [
+[
+"tote",
+1
+],
+[
+"dass tot isch",
+1
+]
+],
+"grc:235": [
+[
+"nei",
+45
+],
+[
+"aber",
+36
+],
+[
+"sondern",
+11
+],
+[
+"nume",
+5
+],
+[
+"es",
+2
+],
+[
+"aber anderi",
+1
+],
+[
+"nei nume",
+1
+],
+[
+"si isch",
+1
+]
+],
+"grc:2353": [
+[
+"veh",
+1
+]
+],
+"grc:2354": [
+[
+"jammere",
+1
+]
+],
+"grc:2359": [
+[
+"haar",
+2
+]
+],
+"grc:2364": [
+[
+"tochter",
+1
+]
+],
+"grc:237": [
+[
+"amenen andere ort",
+1
+]
+],
+"grc:2372": [
+[
+"d wuet",
+1
+]
+],
+"grc:2374": [
+[
+"tür",
+5
+],
+[
+"türe",
+2
+]
+],
+"grc:2375": [
+[
+"schild",
+1
+]
+],
+"grc:2377": [
+[
+"der türhüeter",
+1
+],
+[
+"türhüeteri",
+1
+],
+[
+"d tür ghüetet het",
+1
+]
+],
+"grc:2378": [
+[
+"opfer",
+1
+]
+],
+"grc:2380": [
+[
+"z metzge",
+1
+]
+],
+"grc:2381": [
+[
+"der thomas",
+6
+],
+[
+"thomas",
+1
+]
+],
+"grc:2382": [
+[
+"als panzer",
+1
+]
+],
+"grc:2384": [
+[
+"jakob",
+2
+],
+[
+"der jakob",
+1
+]
+],
+"grc:2390": [
+[
+"gsund mache",
+1
+],
+[
+"gheilt worden isch",
+1
+],
+[
+"würd i heile",
+1
+]
+],
+"grc:2398": [
+[
+"synige",
+3
+],
+[
+"eigete",
+3
+],
+[
+"syni eigete",
+2
+],
+[
+"sym",
+1
+],
+[
+"sy eigete",
+1
+],
+[
+"eigeti",
+1
+],
+[
+"sy art isch",
+1
+],
+[
+"zu ihre ghört",
+1
+]
+],
+"grc:240": [
+[
+"enand",
+10
+],
+[
+"zunenand",
+4
+],
+[
+"underenand",
+2
+],
+[
+"vonenand",
+1
+],
+[
+"wo zunenand ghöre",
+1
+],
+[
+"mitenand",
+1
+]
+],
+"grc:2409": [
+[
+"prieschter",
+1
+]
+],
+"grc:2411": [
+[
+"tämpel",
+11
+]
+],
+"grc:2414": [
+[
+"jerusalem",
+12
+]
+],
+"grc:2415": [
+[
+"jerusalem",
+1
+]
+],
+"grc:242": [
+[
+"wo usebrodlet",
+1
+]
+],
+"grc:2424": [
+[
+"jesus",
+263
+]
+],
+"grc:243": [
+[
+"anderi",
+9
+],
+[
+"en andere",
+5
+],
+[
+"andere",
+5
+],
+[
+"ander",
+4
+],
+[
+"no anderi",
+2
+],
+[
+"eine",
+1
+],
+[
+"es paar",
+1
+],
+[
+"i ha no",
+1
+]
+],
+"grc:2438": [
+[
+"rieme",
+1
+]
+],
+"grc:2440": [
+[
+"chleid",
+2
+],
+[
+"chleider",
+2
+],
+[
+"e purpurmantel",
+1
+],
+[
+"purpurmantel",
+1
+]
+],
+"grc:2441": [
+[
+"chleid",
+1
+]
+],
+"grc:2443": [
+[
+"für dass",
+71
+],
+[
+"dass",
+22
+],
+[
+"für",
+21
+],
+[
+"so",
+8
+],
+[
+"wo",
+6
+],
+[
+"söll",
+4
+],
+[
+"sölle",
+2
+],
+[
+"er söll",
+2
+]
+],
+"grc:2446": [
+[
+"jordan",
+3
+]
+],
+"grc:2449": [
+[
+"judäa",
+6
+]
+],
+"grc:245": [
+[
+"emene frömde",
+1
+],
+[
+"frömde",
+1
+]
+],
+"grc:2453": [
+[
+"jude",
+66
+],
+[
+"judäa",
+1
+],
+[
+"emne jud",
+1
+],
+[
+"e jud",
+1
+],
+[
+"d jude",
+1
+],
+[
+"ne jud",
+1
+]
+],
+"grc:2455": [
+[
+"der judas",
+5
+],
+[
+"judas",
+2
+],
+[
+"em judas",
+2
+]
+],
+"grc:2469": [
+[
+"iskariot",
+5
+]
+],
+"grc:2470": [
+[
+"glych",
+1
+]
+],
+"grc:2474": [
+[
+"israel",
+5
+]
+],
+"grc:2475": [
+[
+"das isch e israelit",
+1
+]
+],
+"grc:2476": [
+[
+"isch gstande",
+5
+],
+[
+"isch dert gstande",
+1
+],
+[
+"steit derby",
+1
+],
+[
+"gstande sy",
+1
+],
+[
+"isch dagstande",
+1
+],
+[
+"si stelle",
+1
+],
+[
+"wo dert gstande isch",
+1
+],
+[
+"dert gstande sy",
+1
+]
+],
+"grc:2479": [
+[
+"gwaltigi",
+2
+]
+],
+"grc:2480": [
+[
+"hei si möge",
+1
+]
+],
+"grc:2486": [
+[
+"fische",
+3
+]
+],
+"grc:2491": [
+[
+"johannes",
+9
+],
+[
+"der johannes",
+8
+],
+[
+"suhn vom johannes",
+3
+],
+[
+"vom johannes",
+2
+]
+],
+"grc:25": [
+[
+"het lieb",
+4
+],
+[
+"lieb gha het",
+4
+],
+[
+"lieb het",
+4
+],
+[
+"lieb ha",
+3
+],
+[
+"lieb gha",
+3
+],
+[
+"heit lieb",
+3
+],
+[
+"du lieb gha hesch",
+3
+],
+[
+"het lieb gha",
+2
+]
+],
+"grc:250": [
+[
+"aloe",
+1
+]
+],
+"grc:2501": [
+[
+"josef",
+2
+],
+[
+"vom josef",
+1
+],
+[
+"der josef",
+1
+]
+],
+"grc:2504": [
+[
+"und i",
+11
+],
+[
+"i",
+4
+],
+[
+"und ig",
+4
+],
+[
+"i sälber o",
+2
+],
+[
+"und i blybe",
+2
+],
+[
+"und i o",
+1
+],
+[
+"ja mi",
+1
+],
+[
+"und o i",
+1
+]
+],
+"grc:2508": [
+[
+"putzt er",
+1
+]
+],
+"grc:2511": [
+[
+"drum het er suber gmacht",
+1
+]
+],
+"grc:2512": [
+[
+"se für iri reinigung bruuche",
+1
+],
+[
+"reinigung",
+1
+]
+],
+"grc:2513": [
+[
+"suber",
+4
+]
+],
+"grc:2516": [
+[
+"und het sech gsetzt",
+1
+],
+[
+"isch bblibe",
+1
+],
+[
+"dert sitze",
+1
+]
+],
+"grc:2518": [
+[
+"schlafsch",
+1
+]
+],
+"grc:2521": [
+[
+"sy dert gsässe",
+1
+],
+[
+"isch abgsässe",
+1
+],
+[
+"albe da gsässen isch",
+1
+],
+[
+"er sitzt",
+1
+]
+],
+"grc:2523": [
+[
+"er isch abgsässe",
+1
+],
+[
+"und isch gsässe",
+1
+],
+[
+"isch gsässe",
+1
+],
+[
+"la sitze",
+1
+]
+],
+"grc:2531": [
+[
+"so wi",
+21
+],
+[
+"wi",
+5
+],
+[
+"eso wi",
+3
+],
+[
+"so win",
+2
+],
+[
+"wi n",
+2
+],
+[
+"mit",
+1
+],
+[
+"grad wi",
+1
+],
+[
+"es isch wi",
+1
+]
+],
+"grc:2532": [
+[
+"und",
+628
+],
+[
+"o",
+74
+],
+[
+"aber",
+19
+],
+[
+"de",
+15
+],
+[
+"und o",
+8
+],
+[
+"mit",
+6
+],
+[
+"da",
+5
+],
+[
+"und doch",
+5
+]
+],
+"grc:2533": [
+[
+"kajaphas",
+3
+],
+[
+"der kajaphas",
+1
+],
+[
+"er",
+1
+]
+],
+"grc:2537": [
+[
+"nöiji",
+1
+],
+[
+"nöis",
+1
+],
+[
+"nöie",
+1
+],
+[
+"nöi",
+1
+]
+],
+"grc:254": [
+[
+"de chettine",
+1
+]
+],
+"grc:2540": [
+[
+"zyt",
+2
+],
+[
+"d zyt",
+1
+],
+[
+"für d zyt",
+1
+],
+[
+"denn",
+1
+],
+[
+"jedi glägeheit",
+1
+],
+[
+"glägeheit",
+1
+]
+],
+"grc:2541": [
+[
+"cheiser",
+2
+],
+[
+"der cheiser",
+1
+]
+],
+"grc:2544": [
+[
+"derby",
+1
+]
+],
+"grc:2545": [
+[
+"brönnt",
+1
+],
+[
+"si verbrönne",
+1
+]
+],
+"grc:2546": [
+[
+"und dert",
+1
+]
+],
+"grc:2548": [
+[
+"so",
+1
+],
+[
+"und är",
+1
+],
+[
+"o die",
+1
+],
+[
+"dä o",
+1
+],
+[
+"die o",
+1
+]
+],
+"grc:2549": [
+[
+"bösi",
+1
+]
+],
+"grc:2556": [
+[
+"unrächt isch",
+1
+],
+[
+"e verbrächer",
+1
+]
+],
+"grc:2560": [
+[
+"öppis unrächts",
+1
+]
+],
+"grc:2564": [
+[
+"söllsch heisse",
+1
+],
+[
+"sy yglade gsi",
+1
+],
+[
+"gott nech grüeft het",
+1
+],
+[
+"dihr beruefe syt",
+1
+]
+],
+"grc:2570": [
+[
+"guet",
+5
+],
+[
+"gueti",
+1
+],
+[
+"mene guete",
+1
+]
+],
+"grc:2573": [
+[
+"rächt",
+3
+],
+[
+"i rächt gredt",
+1
+]
+],
+"grc:2578": [
+[
+"chnöilen i abe",
+1
+]
+],
+"grc:2579": [
+[
+"o wen",
+2
+],
+[
+"und wen",
+1
+],
+[
+"o we",
+1
+]
+],
+"grc:2580": [
+[
+"kana",
+4
+]
+],
+"grc:2584": [
+[
+"kafarnaum",
+5
+]
+],
+"grc:2588": [
+[
+"härz",
+10
+],
+[
+"härze",
+2
+]
+],
+"grc:2590": [
+[
+"frucht",
+10
+],
+[
+"bringt als frucht",
+1
+]
+],
+"grc:2596": [
+[
+"nach",
+5
+],
+[
+"wi",
+3
+],
+[
+"so",
+2
+],
+[
+"dür",
+2
+],
+[
+"nam",
+1
+],
+[
+"bim",
+1
+],
+[
+"über",
+1
+],
+[
+"alli",
+1
+]
+],
+"grc:2597": [
+[
+"abecho isch",
+4
+],
+[
+"abecho",
+2
+],
+[
+"abechunt",
+2
+],
+[
+"i bi abecho",
+2
+],
+[
+"wi abecho isch",
+1
+],
+[
+"abestyge",
+1
+],
+[
+"isch abeggange",
+1
+],
+[
+"chumm abe",
+1
+]
+],
+"grc:26": [
+[
+"liebi",
+7
+],
+[
+"der liebi",
+5
+],
+[
+"lieb",
+2
+],
+[
+"syr liebi",
+1
+],
+[
+"vo öier liebi",
+1
+],
+[
+"se liebi",
+1
+]
+],
+"grc:2602": [
+[
+"der erschaffig",
+1
+],
+[
+"der schöpfig",
+1
+]
+],
+"grc:2608": [
+[
+"me söll bräche",
+1
+],
+[
+"hei broche",
+1
+],
+[
+"hei si broche",
+1
+]
+],
+"grc:2621": [
+[
+"sy gläge",
+1
+],
+[
+"dert lige",
+1
+]
+],
+"grc:2632": [
+[
+"het verurteilt",
+1
+],
+[
+"verurteile",
+1
+]
+],
+"grc:2638": [
+[
+"het bbodiget",
+1
+],
+[
+"wo me verwütscht het",
+1
+],
+[
+"isch verwütscht worde",
+1
+],
+[
+"überfallt",
+1
+],
+[
+"z begryffe d liebi vo chrischtus",
+1
+]
+],
+"grc:264": [
+[
+"het gsündiget",
+2
+],
+[
+"sündige",
+1
+],
+[
+"tue sündige",
+1
+],
+[
+"sündiget",
+1
+]
+],
+"grc:2641": [
+[
+"isch no dert bblibe",
+1
+],
+[
+"verlat",
+1
+]
+],
+"grc:2658": [
+[
+"mir derthi chöme",
+1
+]
+],
+"grc:266": [
+[
+"sünd",
+10
+],
+[
+"sünde",
+4
+],
+[
+"d sünd",
+2
+],
+[
+"e sünd",
+1
+],
+[
+"gsündiget heit",
+1
+]
+],
+"grc:2673": [
+[
+"mit sym lyb het er ufghobe",
+1
+]
+],
+"grc:2677": [
+[
+"usrüschte",
+1
+]
+],
+"grc:268": [
+[
+"e sünder",
+2
+],
+[
+"sündige",
+1
+],
+[
+"d sünder",
+1
+]
+],
+"grc:27": [
+[
+"liebe",
+1
+],
+[
+"lieb",
+1
+]
+],
+"grc:2714": [
+[
+"vor",
+1
+]
+],
+"grc:2716": [
+[
+"we der usgfochte heit",
+1
+]
+],
+"grc:2719": [
+[
+"frisst uuf",
+1
+]
+],
+"grc:2723": [
+[
+"tüeg verchlage",
+1
+],
+[
+"verchlagt",
+1
+],
+[
+"chönne aazchlage",
+1
+]
+],
+"grc:2724": [
+[
+"aachlag",
+1
+]
+],
+"grc:2725": [
+[
+"chläger",
+1
+]
+],
+"grc:2730": [
+[
+"und dass wohnt",
+1
+]
+],
+"grc:2732": [
+[
+"nere wohnig wo drinne wohnt",
+1
+]
+],
+"grc:2736": [
+[
+"unde",
+1
+]
+],
+"grc:2737": [
+[
+"undere",
+1
+]
+],
+"grc:2744": [
+[
+"sech cha rüeme",
+1
+]
+],
+"grc:2748": [
+[
+"kidron",
+1
+]
+],
+"grc:2749": [
+[
+"dert lige",
+2
+],
+[
+"gstande",
+1
+],
+[
+"dert isch gstande",
+1
+],
+[
+"isch gläge",
+1
+],
+[
+"gläge isch",
+1
+]
+],
+"grc:2750": [
+[
+"i tüecher",
+1
+]
+],
+"grc:2756": [
+[
+"lääre",
+1
+]
+],
+"grc:2772": [
+[
+"gäld",
+1
+]
+],
+"grc:2773": [
+[
+"gäldwächsler",
+1
+]
+],
+"grc:2776": [
+[
+"chopf",
+5
+],
+[
+"als ds houpt",
+1
+],
+[
+"houpt",
+1
+],
+[
+"ds houpt",
+1
+],
+[
+"ds houpt isch",
+1
+]
+],
+"grc:2779": [
+[
+"e garte",
+2
+],
+[
+"garte",
+2
+]
+],
+"grc:2780": [
+[
+"gärtner",
+1
+]
+],
+"grc:2786": [
+[
+"kephas",
+1
+]
+],
+"grc:2799": [
+[
+"brieggisch",
+2
+],
+[
+"z briegge",
+1
+],
+[
+"am briegge isch",
+1
+],
+[
+"hei briegget",
+1
+],
+[
+"wärdet briegge",
+1
+],
+[
+"und het bbriegget",
+1
+],
+[
+"si so bbriegget het",
+1
+]
+],
+"grc:2801": [
+[
+"bröche",
+1
+],
+[
+"mit de bröche",
+1
+]
+],
+"grc:2808": [
+[
+"hei bschlosse gha",
+1
+],
+[
+"obschon bschlosse sy gsi",
+1
+]
+],
+"grc:281": [
+[
+"würklech würklech",
+25
+],
+[
+"amen",
+1
+]
+],
+"grc:2812": [
+[
+"e schelm",
+2
+],
+[
+"schelme",
+1
+],
+[
+"schelm",
+1
+]
+],
+"grc:2813": [
+[
+"z stäle",
+1
+],
+[
+"gstole het",
+1
+],
+[
+"söll stäle",
+1
+]
+],
+"grc:2814": [
+[
+"ascht",
+3
+],
+[
+"escht",
+1
+]
+],
+"grc:2817": [
+[
+"für erb",
+1
+],
+[
+"erb isch",
+1
+],
+[
+"es erb",
+1
+]
+],
+"grc:2820": [
+[
+"het gott üüs zu sym erb gmacht",
+1
+]
+],
+"grc:2821": [
+[
+"beruefig",
+2
+],
+[
+"wil öich grüeft het",
+1
+]
+],
+"grc:2827": [
+[
+"er het la sinke",
+1
+]
+],
+"grc:2831": [
+[
+"wo vo de wälle hin und här gworfe",
+1
+]
+],
+"grc:2832": [
+[
+"klopas",
+1
+]
+],
+"grc:2836": [
+[
+"lyb",
+1
+],
+[
+"innerschte",
+1
+]
+],
+"grc:2837": [
+[
+"isch ygschlafe",
+1
+],
+[
+"er schlaft",
+1
+]
+],
+"grc:2838": [
+[
+"gwöhnleche",
+1
+]
+],
+"grc:2848": [
+[
+"weizechorn",
+1
+]
+],
+"grc:2855": [
+[
+"gäldwächsler",
+1
+]
+],
+"grc:2859": [
+[
+"härz",
+1
+],
+[
+"grad näb",
+1
+]
+],
+"grc:286": [
+[
+"lamm",
+2
+]
+],
+"grc:2861": [
+[
+"teich",
+2
+],
+[
+"e teich",
+1
+]
+],
+"grc:2865": [
+[
+"überchunt zrügg",
+1
+]
+],
+"grc:2866": [
+[
+"besser",
+1
+]
+],
+"grc:2872": [
+[
+"isch müed gsi",
+1
+],
+[
+"derfür gchrampfet heit",
+1
+],
+[
+"hei gchrampfet",
+1
+],
+[
+"er söll schaffe",
+1
+]
+],
+"grc:2873": [
+[
+"was gchrampfet hei",
+1
+]
+],
+"grc:288": [
+[
+"räbe",
+3
+]
+],
+"grc:2888": [
+[
+"wältherrscher",
+1
+]
+],
+"grc:2889": [
+[
+"wält",
+75
+],
+[
+"vo der wält",
+3
+],
+[
+"ganzi wält",
+1
+],
+[
+"wält sy gsi",
+1
+],
+[
+"i wält",
+1
+]
+],
+"grc:2894": [
+[
+"chörb",
+1
+]
+],
+"grc:2895": [
+[
+"gliger",
+4
+]
+],
+"grc:2896": [
+[
+"het lut grüeft",
+3
+],
+[
+"rüeft lut",
+1
+]
+],
+"grc:2898": [
+[
+"schädel platz",
+1
+]
+],
+"grc:2901": [
+[
+"dass dihr starch wärdet",
+1
+]
+],
+"grc:2902": [
+[
+"dihr se nid vergät blybe si",
+1
+]
+],
+"grc:2904": [
+[
+"macht",
+1
+],
+[
+"chraft",
+1
+]
+],
+"grc:2905": [
+[
+"hei bbrüelet",
+2
+],
+[
+"het er grüeft",
+1
+],
+[
+"hei lut grüeft",
+1
+],
+[
+"hei si lut bbrüelet",
+1
+],
+[
+"hei si bbrüelet",
+1
+]
+],
+"grc:2906": [
+[
+"ds gschrei",
+1
+]
+],
+"grc:2916": [
+[
+"gärschtebrot",
+2
+]
+],
+"grc:2917": [
+[
+"ds gricht",
+1
+]
+],
+"grc:2919": [
+[
+"richtet",
+6
+],
+[
+"richte",
+2
+],
+[
+"z richte",
+2
+],
+[
+"z verurteile",
+1
+],
+[
+"wird verurteilt",
+1
+],
+[
+"isch verurteilt",
+1
+],
+[
+"i richte",
+1
+],
+[
+"verurteilt",
+1
+]
+],
+"grc:2920": [
+[
+"gricht",
+3
+],
+[
+"ds gricht",
+3
+],
+[
+"urteil",
+2
+],
+[
+"vom gricht",
+1
+],
+[
+"gricht ghalte",
+1
+]
+],
+"grc:2927": [
+[
+"gheime",
+3
+]
+],
+"grc:2928": [
+[
+"het sech versteckt",
+1
+],
+[
+"und het sech versteckt",
+1
+],
+[
+"im gheime",
+1
+]
+],
+"grc:2931": [
+[
+"im gheime",
+1
+]
+],
+"grc:2936": [
+[
+"erschaffe",
+1
+],
+[
+"het er us erschaffe",
+1
+],
+[
+"erschaffe het",
+1
+],
+[
+"isch erschaffe",
+1
+]
+],
+"grc:2940": [
+[
+"ires falsche spil trybe",
+1
+]
+],
+"grc:2944": [
+[
+"sy rings um ne ume gstande",
+1
+]
+],
+"grc:2955": [
+[
+"het sech bbückt",
+1
+],
+[
+"er het sech bbückt",
+1
+]
+],
+"grc:2962": [
+[
+"herr",
+68
+],
+[
+"vom herr",
+3
+],
+[
+"herre",
+2
+],
+[
+"für e herr",
+1
+],
+[
+"jesus",
+1
+],
+[
+"e herr",
+1
+],
+[
+"herr isch",
+1
+],
+[
+"so wi der herr es wott",
+1
+]
+],
+"grc:2963": [
+[
+"regierig",
+1
+]
+],
+"grc:2968": [
+[
+"dorf",
+3
+]
+],
+"grc:297": [
+[
+"us zwöi teile",
+1
+],
+[
+"beidi zäme",
+1
+],
+[
+"beidi",
+1
+]
+],
+"grc:2975": [
+[
+"mir wei lose",
+1
+]
+],
+"grc:2976": [
+[
+"lazarus",
+7
+],
+[
+"der lazarus",
+4
+]
+],
+"grc:2977": [
+[
+"uf d syte",
+1
+]
+],
+"grc:2980": [
+[
+"han i gseit",
+6
+],
+[
+"er redt",
+4
+],
+[
+"het gredt",
+4
+],
+[
+"rede",
+3
+],
+[
+"redsch du",
+3
+],
+[
+"i rede",
+3
+],
+[
+"i gseit ha",
+3
+],
+[
+"redt",
+2
+]
+],
+"grc:2981": [
+[
+"wo verzellt hesch",
+1
+],
+[
+"was i säge",
+1
+]
+],
+"grc:2983": [
+[
+"het gno",
+4
+],
+[
+"dihr nät aa",
+2
+],
+[
+"übercho",
+2
+],
+[
+"aanimmt",
+2
+],
+[
+"überchunt",
+2
+],
+[
+"nimmt",
+2
+],
+[
+"er nimmt",
+2
+],
+[
+"nät doch",
+2
+]
+],
+"grc:2985": [
+[
+"fackele",
+1
+]
+],
+"grc:299": [
+[
+"fählerlos",
+2
+]
+],
+"grc:2992": [
+[
+"volk",
+3
+]
+],
+"grc:2999": [
+[
+"e dienscht",
+1
+]
+],
+"grc:3004": [
+[
+"seit",
+82
+],
+[
+"hei gseit",
+38
+],
+[
+"het gseit",
+36
+],
+[
+"i cha säge",
+25
+],
+[
+"er seit",
+16
+],
+[
+"het er gseit",
+14
+],
+[
+"het",
+14
+],
+[
+"seit er",
+11
+]
+],
+"grc:3012": [
+[
+"es tuech",
+1
+],
+[
+"tuech",
+1
+]
+],
+"grc:3019": [
+[
+"levite",
+1
+]
+],
+"grc:302": [
+[
+"de",
+4
+],
+[
+"wär",
+2
+],
+[
+"hättisch",
+1
+],
+[
+"hätti",
+1
+],
+[
+"nume",
+1
+],
+[
+"würdet",
+1
+],
+[
+"o",
+1
+],
+[
+"was",
+1
+]
+],
+"grc:3022": [
+[
+"ryff",
+1
+],
+[
+"wysse chleider",
+1
+]
+],
+"grc:3027": [
+[
+"e röuber",
+2
+],
+[
+"röuber",
+1
+]
+],
+"grc:303": [
+[
+"jede",
+1
+]
+],
+"grc:3034": [
+[
+"z steinige",
+1
+],
+[
+"weit dihr steinige",
+1
+],
+[
+"mir steinige",
+1
+],
+[
+"steinige",
+1
+]
+],
+"grc:3035": [
+[
+"us stei",
+1
+]
+],
+"grc:3036": [
+[
+"z steinige",
+1
+]
+],
+"grc:3037": [
+[
+"stei",
+3
+],
+[
+"e stei",
+2
+],
+[
+"steine",
+2
+]
+],
+"grc:3038": [
+[
+"steiplatte",
+1
+]
+],
+"grc:3046": [
+[
+"es pfund öppe g",
+1
+],
+[
+"pfund kg",
+1
+]
+],
+"grc:3049": [
+[
+"dihr bedänket",
+1
+]
+],
+"grc:305": [
+[
+"isch ufe ggange",
+3
+],
+[
+"er isch ufegstige",
+2
+],
+[
+"wo ufe",
+1
+],
+[
+"isch ufeggange",
+1
+],
+[
+"isch ufegstige",
+1
+],
+[
+"dert ufe styge",
+1
+],
+[
+"ganget nume ufe",
+1
+],
+[
+"gangen ufe",
+1
+]
+],
+"grc:3056": [
+[
+"wort",
+39
+],
+[
+"es wort",
+1
+],
+[
+"mit",
+1
+],
+[
+"was",
+1
+],
+[
+"mit wort",
+1
+],
+[
+"ds rächte wort",
+1
+]
+],
+"grc:3057": [
+[
+"mit em spiess",
+1
+]
+],
+"grc:3058": [
+[
+"hei si verbrüelet",
+1
+]
+],
+"grc:3062": [
+[
+"andere",
+1
+]
+],
+"grc:3064": [
+[
+"schluss",
+1
+]
+],
+"grc:3067": [
+[
+"bad",
+1
+]
+],
+"grc:3068": [
+[
+"bbadet het",
+1
+]
+],
+"grc:3074": [
+[
+"wolf",
+2
+]
+],
+"grc:3076": [
+[
+"wärdet truurig sy",
+1
+],
+[
+"isch truurig worde",
+1
+],
+[
+"machet truurig",
+1
+]
+],
+"grc:3077": [
+[
+"truurig",
+2
+],
+[
+"truure",
+1
+],
+[
+"schmärze",
+1
+]
+],
+"grc:308": [
+[
+"und jitz cha n i gseh",
+1
+],
+[
+"er de wider chönn gseh",
+1
+],
+[
+"jitz wider cha gseh",
+1
+],
+[
+"däm wo wider gseht",
+1
+]
+],
+"grc:3088": [
+[
+"lampe",
+1
+]
+],
+"grc:3089": [
+[
+"ufztue",
+1
+],
+[
+"rysset ab",
+1
+],
+[
+"er het broche",
+1
+],
+[
+"bbroche wird",
+1
+],
+[
+"usser chraft setze",
+1
+],
+[
+"bindet los",
+1
+],
+[
+"abgrisse",
+1
+]
+],
+"grc:3094": [
+[
+"magdala",
+2
+],
+[
+"vo magdala",
+1
+]
+],
+"grc:3101": [
+[
+"jünger",
+77
+],
+[
+"e jünger",
+1
+]
+],
+"grc:3105": [
+[
+"isch verrückt",
+1
+]
+],
+"grc:3107": [
+[
+"glücklech",
+1
+],
+[
+"glücklech sy",
+1
+]
+],
+"grc:3112": [
+[
+"wyt ewägg",
+2
+],
+[
+"wyt ewägg syt gsi",
+1
+]
+],
+"grc:3115": [
+[
+"geduldig",
+1
+]
+],
+"grc:3118": [
+[
+"lang",
+1
+]
+],
+"grc:312": [
+[
+"s bekannt macht",
+2
+],
+[
+"de seit er",
+1
+],
+[
+"er macht bekannt",
+1
+]
+],
+"grc:3123": [
+[
+"lieber",
+5
+],
+[
+"no meh",
+2
+]
+],
+"grc:3124": [
+[
+"malchus",
+1
+]
+],
+"grc:3129": [
+[
+"vo ihm glehrt het",
+1
+],
+[
+"wen er doch öppis glehrt het",
+1
+],
+[
+"heit lehre gchenne",
+1
+]
+],
+"grc:3131": [
+[
+"manna",
+2
+]
+],
+"grc:3136": [
+[
+"marta",
+7
+],
+[
+"d marta",
+2
+]
+],
+"grc:3137": [
+[
+"maria",
+9
+],
+[
+"d maria",
+4
+],
+[
+"vo der maria",
+1
+],
+[
+"zur maria",
+1
+]
+],
+"grc:314": [
+[
+"hei gläse",
+1
+],
+[
+"dihr läset",
+1
+]
+],
+"grc:3140": [
+[
+"het bezügt",
+3
+],
+[
+"zügnis git",
+3
+],
+[
+"z bezüge",
+2
+],
+[
+"er het bezüge",
+1
+],
+[
+"bezügt",
+1
+],
+[
+"i bezüge",
+1
+],
+[
+"ihm öppis seit",
+1
+],
+[
+"mir bezüge",
+1
+]
+],
+"grc:3141": [
+[
+"zügnis",
+13
+],
+[
+"züge",
+1
+]
+],
+"grc:3143": [
+[
+"bezüge s",
+1
+]
+],
+"grc:3146": [
+[
+"ne la uspöitsche",
+1
+]
+],
+"grc:3153": [
+[
+"isch läär und für nüüt",
+1
+]
+],
+"grc:3162": [
+[
+"schwärt",
+2
+],
+[
+"es schwärt",
+1
+]
+],
+"grc:3164": [
+[
+"hei gstritte",
+1
+]
+],
+"grc:3173": [
+[
+"grösser als",
+6
+],
+[
+"grösseri",
+2
+],
+[
+"no grösseri sache",
+1
+],
+[
+"no grösseri",
+1
+],
+[
+"wo meh gilt als",
+1
+],
+[
+"starche",
+1
+],
+[
+"gröschte",
+1
+],
+[
+"ganz lut",
+1
+]
+],
+"grc:3174": [
+[
+"gross",
+1
+]
+],
+"grc:3177": [
+[
+"übersetzt",
+2
+]
+],
+"grc:3180": [
+[
+"hinderlischt",
+1
+]
+],
+"grc:3182": [
+[
+"machet nech bsoffe",
+1
+]
+],
+"grc:3184": [
+[
+"d lüt de gnue trunke hei",
+1
+]
+],
+"grc:3195": [
+[
+"dä isch gsi",
+1
+],
+[
+"er wott",
+1
+],
+[
+"si wei",
+1
+],
+[
+"het speter",
+1
+],
+[
+"wott ächt",
+1
+],
+[
+"wott er",
+1
+],
+[
+"sölle",
+1
+],
+[
+"müess",
+1
+]
+],
+"grc:3196": [
+[
+"glider",
+2
+]
+],
+"grc:3199": [
+[
+"gläge isch",
+1
+],
+[
+"öppis a gläge isch",
+1
+]
+],
+"grc:32": [
+[
+"ängel",
+2
+],
+[
+"en ängel",
+1
+]
+],
+"grc:3303": [
+[
+"einte",
+1
+],
+[
+"zwar",
+1
+],
+[
+"no",
+1
+]
+],
+"grc:3305": [
+[
+"aber",
+4
+]
+],
+"grc:3306": [
+[
+"blybt",
+10
+],
+[
+"blybet",
+3
+],
+[
+"er isch bblibe",
+2
+],
+[
+"blybe",
+2
+],
+[
+"isch bblibe",
+2
+],
+[
+"er blybt",
+2
+],
+[
+"dihr blybet",
+2
+],
+[
+"dass blybt",
+2
+]
+],
+"grc:3313": [
+[
+"teile",
+1
+],
+[
+"e teil",
+1
+],
+[
+"syte",
+1
+],
+[
+"gägete",
+1
+],
+[
+"glid",
+1
+]
+],
+"grc:3319": [
+[
+"zmitts under ne",
+2
+],
+[
+"aber zmitts under",
+1
+],
+[
+"d mitti",
+1
+],
+[
+"der mitti",
+1
+],
+[
+"i der mitti",
+1
+]
+],
+"grc:3320": [
+[
+"muure",
+1
+]
+],
+"grc:3322": [
+[
+"wo halb düre gsi isch",
+1
+]
+],
+"grc:3323": [
+[
+"messias",
+1
+],
+[
+"der messias",
+1
+]
+],
+"grc:3324": [
+[
+"voll",
+1
+],
+[
+"hei si gfüllt",
+1
+],
+[
+"voll vo",
+1
+]
+],
+"grc:3326": [
+[
+"mit",
+21
+],
+[
+"bi",
+11
+],
+[
+"nachär",
+5
+],
+[
+"drufabe",
+4
+],
+[
+"speter",
+3
+],
+[
+"bin",
+3
+],
+[
+"by",
+3
+],
+[
+"und",
+2
+]
+],
+"grc:3327": [
+[
+"er isch scho übere ggange",
+1
+],
+[
+"gang doch furt",
+1
+],
+[
+"furt z ga",
+1
+]
+],
+"grc:3330": [
+[
+"wo n er cha gä",
+1
+]
+],
+"grc:3342": [
+[
+"underdesse",
+1
+]
+],
+"grc:3355": [
+[
+"mass bis liter",
+1
+]
+],
+"grc:3358": [
+[
+"määs",
+2
+],
+[
+"mass",
+1
+],
+[
+"s ihm zuegmässe isch",
+1
+]
+],
+"grc:3360": [
+[
+"bis",
+1
+]
+],
+"grc:3361": [
+[
+"nid",
+73
+],
+[
+"ächt",
+10
+],
+[
+"öppe",
+6
+],
+[
+"nume",
+4
+],
+[
+"nid öppe",
+3
+],
+[
+"meh",
+3
+],
+[
+"ke",
+3
+],
+[
+"nüüt",
+3
+]
+],
+"grc:3366": [
+[
+"und nid",
+2
+],
+[
+"und kei",
+1
+],
+[
+"nid emal",
+1
+]
+],
+"grc:3367": [
+[
+"vo niemerem",
+1
+]
+],
+"grc:3371": [
+[
+"nümme",
+4
+],
+[
+"vo jitz aa nümme",
+1
+]
+],
+"grc:3372": [
+[
+"läng",
+1
+]
+],
+"grc:3377": [
+[
+"söll er s mälde",
+1
+]
+],
+"grc:3384": [
+[
+"mueter",
+12
+],
+[
+"iri",
+1
+]
+],
+"grc:3385": [
+[
+"ächt",
+2
+],
+[
+"öppe",
+1
+]
+],
+"grc:3392": [
+[
+"si unrein wärde",
+1
+]
+],
+"grc:3395": [
+[
+"e mischig",
+1
+]
+],
+"grc:3398": [
+[
+"no nes wyli",
+3
+],
+[
+"es wyli",
+3
+],
+[
+"nume",
+1
+],
+[
+"nume chly",
+1
+],
+[
+"churz",
+1
+],
+[
+"nes chlys wyli",
+1
+],
+[
+"wyli",
+1
+]
+],
+"grc:3402": [
+[
+"nache",
+1
+]
+],
+"grc:3403": [
+[
+"hei dra dänkt",
+2
+],
+[
+"isch ne z sinn cho",
+1
+]
+],
+"grc:3404": [
+[
+"hasst",
+3
+],
+[
+"hasset",
+2
+],
+[
+"het ghasset",
+2
+],
+[
+"hasse",
+1
+],
+[
+"hasset si",
+1
+],
+[
+"si ghasset het",
+1
+],
+[
+"dä hasst",
+1
+],
+[
+"hei glych ghasset",
+1
+]
+],
+"grc:3408": [
+[
+"sy lohn",
+1
+]
+],
+"grc:3411": [
+[
+"taglöhner",
+1
+],
+[
+"nume taglöhner",
+1
+]
+],
+"grc:3417": [
+[
+"dänke a öich",
+1
+]
+],
+"grc:3419": [
+[
+"grab",
+14
+],
+[
+"gräber lige sy",
+1
+],
+[
+"es grab",
+1
+]
+],
+"grc:3421": [
+[
+"dänket dra",
+1
+],
+[
+"dihr dänket",
+1
+],
+[
+"dänkt si",
+1
+],
+[
+"dänket draa",
+1
+]
+],
+"grc:3430": [
+[
+"ehebruch",
+1
+]
+],
+"grc:3431": [
+[
+"bim ehebruch",
+1
+]
+],
+"grc:3438": [
+[
+"wohnige",
+1
+],
+[
+"wohnig",
+1
+]
+],
+"grc:3439": [
+[
+"einzige",
+2
+],
+[
+"vom einzige suhn",
+1
+],
+[
+"der einzig suhn",
+1
+]
+],
+"grc:3440": [
+[
+"nume",
+6
+]
+],
+"grc:3441": [
+[
+"alleini",
+4
+],
+[
+"aleini",
+2
+],
+[
+"einzige",
+1
+],
+[
+"nume",
+1
+],
+[
+"es einzigs chorn",
+1
+],
+[
+"einzig",
+1
+]
+],
+"grc:345": [
+[
+"wo da gsässe sy",
+1
+],
+[
+"wo am tisch gsi sy",
+1
+],
+[
+"am tisch gläge",
+1
+],
+[
+"am tisch",
+1
+]
+],
+"grc:346": [
+[
+"söll er under eis houpt bringe",
+1
+]
+],
+"grc:3464": [
+[
+"salbi",
+2
+],
+[
+"mit salbi",
+1
+],
+[
+"nardenöl",
+1
+]
+],
+"grc:3466": [
+[
+"gheimnis",
+6
+]
+],
+"grc:3473": [
+[
+"dumms gschwätz",
+1
+]
+],
+"grc:3475": [
+[
+"der mose",
+7
+],
+[
+"mose",
+2
+],
+[
+"e mose",
+1
+],
+[
+"em mose",
+1
+],
+[
+"vom mose",
+1
+],
+[
+"zum mose",
+1
+]
+],
+"grc:3478": [
+[
+"nazaret",
+2
+]
+],
+"grc:3480": [
+[
+"nazaret",
+3
+]
+],
+"grc:3482": [
+[
+"der natanael",
+5
+],
+[
+"natanael",
+1
+]
+],
+"grc:3483": [
+[
+"ja",
+3
+]
+],
+"grc:3485": [
+[
+"tämpel",
+3
+],
+[
+"mene tämpel",
+1
+]
+],
+"grc:3487": [
+[
+"nardenöl",
+1
+]
+],
+"grc:3498": [
+[
+"tote",
+5
+],
+[
+"de tote",
+4
+],
+[
+"tod",
+2
+],
+[
+"de toten",
+1
+]
+],
+"grc:3501": [
+[
+"no jünger",
+1
+]
+],
+"grc:3506": [
+[
+"winkt",
+1
+]
+],
+"grc:3516": [
+[
+"wi chlyni chinder",
+1
+]
+],
+"grc:352": [
+[
+"het er sech ufgrichtet",
+1
+],
+[
+"het sech ufgrichtet",
+1
+]
+],
+"grc:3528": [
+[
+"ha überwunde",
+1
+]
+],
+"grc:353": [
+[
+"nät",
+2
+]
+],
+"grc:3530": [
+[
+"der nikodemus",
+4
+],
+[
+"nikodemus",
+1
+]
+],
+"grc:3537": [
+[
+"becki",
+1
+]
+],
+"grc:3538": [
+[
+"wäsch di",
+2
+],
+[
+"wäsche",
+2
+],
+[
+"het sech gwäsche",
+1
+],
+[
+"ha mi gwäsche",
+1
+],
+[
+"i ha mi gwäsche",
+1
+],
+[
+"z wäsche",
+1
+],
+[
+"wosch wäsche",
+1
+],
+[
+"wäschisch du",
+1
+]
+],
+"grc:3539": [
+[
+"verstande",
+1
+],
+[
+"merke",
+1
+],
+[
+"üüs nume chöi dänke",
+1
+]
+],
+"grc:3542": [
+[
+"weid",
+1
+]
+],
+"grc:3551": [
+[
+"gsetz",
+15
+],
+[
+"es gsetz",
+1
+]
+],
+"grc:3559": [
+[
+"wyset zrächt",
+1
+]
+],
+"grc:3563": [
+[
+"dänke",
+2
+]
+],
+"grc:3565": [
+[
+"brut",
+1
+]
+],
+"grc:3566": [
+[
+"brütigam",
+3
+],
+[
+"der brütigam",
+1
+]
+],
+"grc:3568": [
+[
+"jitz",
+28
+],
+[
+"grad no",
+1
+],
+[
+"jitz grad",
+1
+],
+[
+"jitz no",
+1
+]
+],
+"grc:3570": [
+[
+"jitz",
+1
+]
+],
+"grc:3571": [
+[
+"nacht",
+3
+],
+[
+"znacht",
+2
+],
+[
+"d nacht",
+1
+]
+],
+"grc:3572": [
+[
+"het dürstoche",
+1
+]
+],
+"grc:3581": [
+[
+"sy öich frömd gsi",
+1
+],
+[
+"frömdi",
+1
+]
+],
+"grc:3583": [
+[
+"verdoret",
+1
+]
+],
+"grc:3584": [
+[
+"und glähmti",
+1
+]
+],
+"grc:3588": [
+[
+"der",
+321
+],
+[
+"d",
+321
+],
+[
+"ds",
+131
+],
+[
+"vo",
+82
+],
+[
+"de",
+75
+],
+[
+"wo",
+71
+],
+[
+"vom",
+64
+],
+[
+"em",
+43
+]
+],
+"grc:3594": [
+[
+"de füert er",
+1
+]
+],
+"grc:3597": [
+[
+"reis",
+1
+]
+],
+"grc:3598": [
+[
+"wäg",
+4
+]
+],
+"grc:3605": [
+[
+"er stinkt",
+1
+]
+],
+"grc:3608": [
+[
+"lynige tüecher",
+2
+],
+[
+"i lynigi tüecher",
+1
+],
+[
+"tüecher",
+1
+]
+],
+"grc:3609": [
+[
+"syt d huslüt",
+1
+]
+],
+"grc:361": [
+[
+"ohni sünd isch",
+1
+]
+],
+"grc:3614": [
+[
+"huus",
+3
+],
+[
+"familie",
+1
+],
+[
+"ganze huus",
+1
+]
+],
+"grc:3618": [
+[
+"het me a bbouet",
+1
+]
+],
+"grc:3619": [
+[
+"bou",
+1
+],
+[
+"ufbbouet wird",
+1
+],
+[
+"und bouet uuf",
+1
+],
+[
+"ufbouet",
+1
+]
+],
+"grc:3622": [
+[
+"plan",
+1
+],
+[
+"dass aavertrout het",
+1
+],
+[
+"gott wott dürefüere",
+1
+]
+],
+"grc:3624": [
+[
+"huus",
+2
+],
+[
+"es gschäftshuus",
+1
+],
+[
+"hei",
+1
+],
+[
+"daheime",
+1
+]
+],
+"grc:3631": [
+[
+"wy",
+4
+],
+[
+"der wy",
+1
+],
+[
+"zu wy",
+1
+],
+[
+"mit wy",
+1
+]
+],
+"grc:3633": [
+[
+"i gloube",
+1
+]
+],
+"grc:3638": [
+[
+"achtedryssg",
+1
+],
+[
+"acht",
+1
+]
+],
+"grc:3641": [
+[
+"churz",
+1
+]
+],
+"grc:365": [
+[
+"dihr söllet nöi wärde",
+1
+]
+],
+"grc:3650": [
+[
+"ganze",
+3
+],
+[
+"ganz und gar",
+1
+],
+[
+"ganz",
+1
+],
+[
+"bis unde us eim stück",
+1
+]
+],
+"grc:3664": [
+[
+"wi",
+1
+],
+[
+"nume glych",
+1
+]
+],
+"grc:3668": [
+[
+"grad eso",
+2
+],
+[
+"grad eso o",
+1
+]
+],
+"grc:3670": [
+[
+"er het offe gredt",
+1
+],
+[
+"er het bekennt",
+1
+],
+[
+"bekennt",
+1
+],
+[
+"hei si s offe bekennt",
+1
+]
+],
+"grc:3674": [
+[
+"mitenand",
+2
+],
+[
+"binenand",
+1
+]
+],
+"grc:3676": [
+[
+"und glych",
+1
+]
+],
+"grc:3678": [
+[
+"es junge esel",
+1
+]
+],
+"grc:3686": [
+[
+"name",
+23
+],
+[
+"het gheisse",
+2
+],
+[
+"gheisse",
+1
+],
+[
+"ne name",
+1
+]
+],
+"grc:3687": [
+[
+"wo öppe het",
+1
+],
+[
+"ire name het",
+1
+],
+[
+"söll d red sy",
+1
+]
+],
+"grc:3688": [
+[
+"eselsfüli",
+1
+]
+],
+"grc:3689": [
+[
+"würklech",
+1
+]
+],
+"grc:3690": [
+[
+"essig",
+3
+]
+],
+"grc:3694": [
+[
+"nach",
+3
+],
+[
+"zrügg",
+1
+],
+[
+"nache",
+1
+]
+],
+"grc:3696": [
+[
+"waffe",
+1
+]
+],
+"grc:3699": [
+[
+"wo",
+14
+],
+[
+"wohi n",
+5
+],
+[
+"won",
+3
+],
+[
+"wo n",
+3
+],
+[
+"dert won",
+2
+],
+[
+"dert",
+2
+]
+],
+"grc:37": [
+[
+"gheiliget",
+2
+],
+[
+"mach gheiliget sy",
+1
+],
+[
+"heiligen",
+1
+],
+[
+"er het heilig mache",
+1
+]
+],
+"grc:3704": [
+[
+"für dass",
+1
+]
+],
+"grc:3708": [
+[
+"lueget",
+11
+],
+[
+"het gseh",
+5
+],
+[
+"lue",
+5
+],
+[
+"hei gseh",
+3
+],
+[
+"wärdet dihr gseh",
+3
+],
+[
+"cho luege",
+2
+],
+[
+"gseh",
+2
+],
+[
+"gseh hei",
+2
+]
+],
+"grc:3709": [
+[
+"töubi",
+2
+],
+[
+"wo d töubi vo gott verdienet hei",
+1
+],
+[
+"d töubi",
+1
+]
+],
+"grc:3710": [
+[
+"wärdet töub",
+1
+]
+],
+"grc:3722": [
+[
+"am morge früe",
+1
+]
+],
+"grc:3735": [
+[
+"bärg",
+4
+],
+[
+"ölbärg",
+1
+]
+],
+"grc:3737": [
+[
+"als waise",
+1
+]
+],
+"grc:3739": [
+[
+"wo",
+48
+],
+[
+"won",
+34
+],
+[
+"was",
+16
+],
+[
+"ihm",
+10
+],
+[
+"das",
+10
+],
+[
+"dä wo",
+9
+],
+[
+"däm",
+6
+],
+[
+"dä",
+6
+]
+],
+"grc:3742": [
+[
+"heiligkeit",
+1
+]
+],
+"grc:3744": [
+[
+"duft",
+1
+],
+[
+"wi ne duft",
+1
+]
+],
+"grc:3745": [
+[
+"wo",
+3
+],
+[
+"won",
+2
+],
+[
+"allne wo",
+1
+],
+[
+"so vil",
+1
+],
+[
+"um was das",
+1
+],
+[
+"was",
+1
+]
+],
+"grc:3747": [
+[
+"chnoche",
+1
+]
+],
+"grc:3748": [
+[
+"si",
+2
+],
+[
+"das",
+2
+],
+[
+"dä",
+1
+],
+[
+"die",
+1
+]
+],
+"grc:3751": [
+[
+"hüft",
+1
+]
+],
+"grc:3752": [
+[
+"we",
+11
+],
+[
+"wen",
+5
+],
+[
+"solang",
+1
+]
+],
+"grc:3753": [
+[
+"wo",
+15
+],
+[
+"won",
+4
+],
+[
+"wo n",
+1
+],
+[
+"solang",
+1
+]
+],
+"grc:3754": [
+[
+"dass",
+108
+],
+[
+"wil",
+69
+],
+[
+"ja",
+20
+],
+[
+"nämlech",
+4
+],
+[
+"dass isch gsi",
+1
+],
+[
+"s",
+1
+],
+[
+"wi",
+1
+],
+[
+"wil ja",
+1
+]
+],
+"grc:3756": [
+[
+"nid",
+224
+],
+[
+"ke",
+17
+],
+[
+"nie",
+8
+],
+[
+"nüüt",
+7
+],
+[
+"nei nid",
+3
+],
+[
+"nei",
+3
+],
+[
+"niemer",
+3
+],
+[
+"kes",
+2
+]
+],
+"grc:3761": [
+[
+"und nid",
+4
+],
+[
+"und o nid",
+2
+],
+[
+"nid emal",
+2
+],
+[
+"nid",
+2
+],
+[
+"nüüt",
+1
+],
+[
+"o",
+1
+],
+[
+"no",
+1
+],
+[
+"o nid",
+1
+]
+],
+"grc:3762": [
+[
+"niemer",
+23
+],
+[
+"nüüt",
+12
+],
+[
+"keine",
+4
+],
+[
+"niemer meh",
+2
+],
+[
+"gar nüüt",
+2
+],
+[
+"ke",
+2
+],
+[
+"öpperem",
+1
+],
+[
+"kes",
+1
+]
+],
+"grc:3763": [
+[
+"no nie",
+1
+]
+],
+"grc:3764": [
+[
+"no nid",
+2
+],
+[
+"no",
+1
+]
+],
+"grc:3765": [
+[
+"nümme",
+12
+],
+[
+"nümm",
+1
+]
+],
+"grc:3766": [
+[
+"also doch",
+1
+]
+],
+"grc:3767": [
+[
+"da",
+71
+],
+[
+"du",
+14
+],
+[
+"also",
+10
+],
+[
+"drum",
+8
+],
+[
+"de",
+6
+],
+[
+"so",
+6
+],
+[
+"jitz",
+5
+],
+[
+"wo",
+2
+]
+],
+"grc:3768": [
+[
+"no nid",
+10
+],
+[
+"nid",
+1
+],
+[
+"no nid emal",
+1
+]
+],
+"grc:377": [
+[
+"absitze",
+1
+],
+[
+"sy abgsässe",
+1
+],
+[
+"sech a tisch gleit",
+1
+],
+[
+"lehnt sech zrügg",
+1
+],
+[
+"sech glähnt",
+1
+]
+],
+"grc:3772": [
+[
+"himel",
+22
+]
+],
+"grc:3777": [
+[
+"weder",
+3
+],
+[
+"no",
+3
+],
+[
+"ke",
+1
+],
+[
+"und",
+1
+]
+],
+"grc:3778": [
+[
+"das",
+89
+],
+[
+"dä",
+35
+],
+[
+"drum",
+19
+],
+[
+"däm",
+14
+],
+[
+"die",
+12
+],
+[
+"dere",
+10
+],
+[
+"die da",
+5
+],
+[
+"är",
+4
+]
+],
+"grc:3779": [
+[
+"so",
+8
+],
+[
+"eso",
+6
+],
+[
+"grad eso",
+1
+],
+[
+"das",
+1
+],
+[
+"genau das",
+1
+]
+],
+"grc:3780": [
+[
+"nid",
+4
+],
+[
+"nei",
+1
+]
+],
+"grc:3784": [
+[
+"de söllet",
+1
+],
+[
+"mues",
+1
+],
+[
+"sölle",
+1
+]
+],
+"grc:3787": [
+[
+"machet s we me nech zueluegt",
+1
+]
+],
+"grc:3788": [
+[
+"ouge",
+14
+],
+[
+"d ouge",
+2
+],
+[
+"lueget",
+1
+],
+[
+"ufgluegt",
+1
+],
+[
+"ufegluegt",
+1
+]
+],
+"grc:3789": [
+[
+"schlange",
+1
+]
+],
+"grc:3793": [
+[
+"lüt",
+17
+],
+[
+"vil lüt",
+1
+],
+[
+"volk",
+1
+],
+[
+"vile lüt",
+1
+]
+],
+"grc:3795": [
+[
+"fische",
+3
+],
+[
+"e fisch",
+1
+],
+[
+"fisch",
+1
+]
+],
+"grc:3798": [
+[
+"s aabe",
+1
+],
+[
+"aabe",
+1
+]
+],
+"grc:3799": [
+[
+"em schyn",
+1
+],
+[
+"gsicht",
+1
+]
+],
+"grc:3808": [
+[
+"e bueb",
+1
+]
+],
+"grc:3809": [
+[
+"erziet",
+1
+]
+],
+"grc:3813": [
+[
+"chind",
+2
+],
+[
+"chinder",
+1
+]
+],
+"grc:3814": [
+[
+"magd",
+1
+]
+],
+"grc:3816": [
+[
+"bueb",
+1
+]
+],
+"grc:3817": [
+[
+"preicht",
+1
+]
+],
+"grc:3820": [
+[
+"alt",
+1
+]
+],
+"grc:3823": [
+[
+"kämpfe",
+1
+]
+],
+"grc:3825": [
+[
+"wider",
+30
+],
+[
+"no einisch",
+11
+],
+[
+"o no",
+1
+],
+[
+"wider wider",
+1
+],
+[
+"no",
+1
+]
+],
+"grc:3833": [
+[
+"ganzi rüschtig",
+2
+]
+],
+"grc:3834": [
+[
+"und hinderlischt",
+1
+]
+],
+"grc:3842": [
+[
+"geng",
+8
+]
+],
+"grc:3844": [
+[
+"vo",
+16
+],
+[
+"bi",
+5
+],
+[
+"vom",
+4
+],
+[
+"wo vom chunt",
+1
+],
+[
+"by",
+1
+],
+[
+"se",
+1
+],
+[
+"vonenand",
+1
+],
+[
+"bim",
+1
+]
+],
+"grc:3854": [
+[
+"d lüt sy cho",
+1
+],
+[
+"isch er cho",
+1
+]
+],
+"grc:3855": [
+[
+"wo jesus düregloffen isch",
+1
+]
+],
+"grc:386": [
+[
+"uferstehig",
+4
+]
+],
+"grc:3860": [
+[
+"usgliferet het",
+4
+],
+[
+"würd uslifere",
+2
+],
+[
+"häreggä het",
+2
+],
+[
+"usgliferet",
+1
+],
+[
+"er söll uslifere",
+1
+],
+[
+"wird uslifere",
+1
+],
+[
+"mir usgliferet",
+1
+],
+[
+"hei usgliferet",
+1
+]
+],
+"grc:3870": [
+[
+"bitten",
+1
+],
+[
+"är söll früsche muet gä",
+1
+]
+],
+"grc:3875": [
+[
+"hälfer",
+3
+],
+[
+"en hälfer",
+1
+]
+],
+"grc:3879": [
+[
+"er bückt sech",
+1
+],
+[
+"het si sech bbückt und ynegluegt",
+1
+]
+],
+"grc:3880": [
+[
+"hei ufgno",
+1
+],
+[
+"nime",
+1
+],
+[
+"si hei übernoh",
+1
+]
+],
+"grc:3888": [
+[
+"z tröschte",
+1
+],
+[
+"tröschtet hei",
+1
+]
+],
+"grc:390": [
+[
+"hei ghört hei gläbt",
+1
+]
+],
+"grc:3900": [
+[
+"verfählige",
+1
+],
+[
+"nech verfählt",
+1
+],
+[
+"üsne verfählige",
+1
+]
+],
+"grc:3904": [
+[
+"der rüschttag",
+1
+],
+[
+"rüschttag",
+1
+],
+[
+"s rüschttag gsi isch",
+1
+]
+],
+"grc:391": [
+[
+"öiem läbe",
+1
+]
+],
+"grc:3918": [
+[
+"isch da",
+2
+]
+],
+"grc:3936": [
+[
+"wo derby gstande isch",
+1
+],
+[
+"näbe nere",
+1
+],
+[
+"het härestelle",
+1
+]
+],
+"grc:3941": [
+[
+"hindersasse",
+1
+]
+],
+"grc:3942": [
+[
+"glychnis",
+4
+]
+],
+"grc:3949": [
+[
+"reizet zur töubi",
+1
+]
+],
+"grc:3950": [
+[
+"e töubi heit",
+1
+]
+],
+"grc:3954": [
+[
+"offe",
+3
+],
+[
+"grad use",
+3
+],
+[
+"frei use",
+2
+],
+[
+"dass me überall gchennt",
+1
+],
+[
+"s grad use",
+1
+],
+[
+"frei",
+1
+]
+],
+"grc:3955": [
+[
+"i muetig cha",
+1
+]
+],
+"grc:3956": [
+[
+"alls",
+31
+],
+[
+"alli",
+25
+],
+[
+"jede",
+13
+],
+[
+"allne",
+7
+],
+[
+"allem",
+7
+],
+[
+"jedem",
+3
+],
+[
+"ganze",
+3
+],
+[
+"vo allne",
+2
+]
+],
+"grc:3957": [
+[
+"passa",
+9
+],
+[
+"passamahl",
+1
+]
+],
+"grc:396": [
+[
+"umgchehrt",
+1
+]
+],
+"grc:3962": [
+[
+"vatter",
+131
+],
+[
+"vätter",
+5
+],
+[
+"der vatter",
+3
+],
+[
+"em vatter",
+2
+],
+[
+"vorfahre",
+1
+],
+[
+"öiem vatter",
+1
+],
+[
+"öie vatter ihm",
+1
+],
+[
+"vatter isch",
+1
+]
+],
+"grc:3965": [
+[
+"familie",
+1
+]
+],
+"grc:3968": [
+[
+"heimatort",
+1
+]
+],
+"grc:3972": [
+[
+"der paulus",
+1
+],
+[
+"paulus",
+1
+]
+],
+"grc:3973": [
+[
+"hören i uuf",
+1
+]
+],
+"grc:3983": [
+[
+"het hunger",
+1
+]
+],
+"grc:3985": [
+[
+"für uf d prob z stelle",
+2
+]
+],
+"grc:3992": [
+[
+"gschickt het",
+12
+],
+[
+"wo gschickt het",
+12
+],
+[
+"gschickt hei",
+1
+],
+[
+"mi gschickt het",
+1
+],
+[
+"vatter wo mi gschickt het",
+1
+],
+[
+"won i schicke",
+1
+],
+[
+"schickt",
+1
+],
+[
+"schicke",
+1
+]
+],
+"grc:3995": [
+[
+"der schwigervatter",
+1
+]
+],
+"grc:40": [
+[
+"chrischte",
+7
+],
+[
+"heilig",
+6
+],
+[
+"heilige",
+4
+],
+[
+"heiligem",
+1
+],
+[
+"allne chrischte",
+1
+],
+[
+"für chrischte",
+1
+]
+],
+"grc:4000": [
+[
+"füftuusig",
+1
+]
+],
+"grc:4002": [
+[
+"füf",
+4
+],
+[
+"füfezwänzg",
+1
+]
+],
+"grc:4004": [
+[
+"füfzg",
+1
+],
+[
+"hundertdrüefüfzg",
+1
+]
+],
+"grc:4006": [
+[
+"voll vertroue",
+1
+]
+],
+"grc:4008": [
+[
+"änet",
+3
+],
+[
+"am änere ufer",
+2
+],
+[
+"a ds änere ufer",
+1
+],
+[
+"über",
+1
+],
+[
+"äne",
+1
+]
+],
+"grc:4012": [
+[
+"über",
+16
+],
+[
+"für",
+16
+],
+[
+"vo",
+13
+],
+[
+"vom",
+5
+],
+[
+"wäge",
+3
+],
+[
+"nach",
+2
+],
+[
+"über d",
+1
+],
+[
+"drüber",
+1
+]
+],
+"grc:4016": [
+[
+"si hein umgleit",
+1
+]
+],
+"grc:4019": [
+[
+"isch verbunde gsi",
+1
+]
+],
+"grc:402": [
+[
+"isch er zrügg",
+1
+]
+],
+"grc:4024": [
+[
+"leget als gurt um",
+1
+]
+],
+"grc:4026": [
+[
+"da umestande",
+1
+]
+],
+"grc:4030": [
+[
+"helm",
+1
+]
+],
+"grc:4043": [
+[
+"louf",
+3
+],
+[
+"läbet",
+3
+],
+[
+"umegeit",
+2
+],
+[
+"verbyloufe het",
+1
+],
+[
+"isch gloffe",
+1
+],
+[
+"loufe",
+1
+],
+[
+"sy umezoge",
+1
+],
+[
+"isch umezoge",
+1
+]
+],
+"grc:4047": [
+[
+"die ganz wo gott ghöre",
+1
+]
+],
+"grc:4052": [
+[
+"wo fürbblibe sy",
+1
+],
+[
+"fürbblibe sy",
+1
+],
+[
+"und er het überuus rych gschänkt",
+1
+]
+],
+"grc:4053": [
+[
+"zwar im überfluss",
+1
+]
+],
+"grc:4058": [
+[
+"ne tube",
+1
+],
+[
+"tube",
+1
+],
+[
+"tubehändler",
+1
+]
+],
+"grc:4059": [
+[
+"beschnydet dihr",
+1
+]
+],
+"grc:406": [
+[
+"der andreas",
+3
+],
+[
+"vom andreas",
+1
+],
+[
+"andreas",
+1
+]
+],
+"grc:4060": [
+[
+"ne gsteckt",
+1
+]
+],
+"grc:4061": [
+[
+"beschnydig",
+1
+],
+[
+"beschnitte",
+1
+],
+[
+"beschnitteni wäge der beschnydig",
+1
+]
+],
+"grc:4064": [
+[
+"umetribe wärde",
+1
+]
+],
+"grc:4074": [
+[
+"petrus",
+27
+],
+[
+"der petrus",
+5
+],
+[
+"vom petrus",
+1
+],
+[
+"zum petrus",
+1
+]
+],
+"grc:4077": [
+[
+"der brunne",
+1
+],
+[
+"brunne",
+1
+],
+[
+"nere quelle",
+1
+]
+],
+"grc:4081": [
+[
+"dräck",
+3
+],
+[
+"e chly dräck",
+2
+]
+],
+"grc:4083": [
+[
+"elle öppe m",
+1
+]
+],
+"grc:4084": [
+[
+"verhafte",
+1
+],
+[
+"z verhafte",
+1
+],
+[
+"verhaftet",
+1
+],
+[
+"het verhaftet",
+1
+],
+[
+"z packe",
+1
+],
+[
+"si chönne verhafte",
+1
+],
+[
+"hei si gfange",
+1
+],
+[
+"dihr gfange heit",
+1
+]
+],
+"grc:4088": [
+[
+"verbitterig",
+1
+]
+],
+"grc:4091": [
+[
+"der pilatus",
+14
+],
+[
+"pilatus",
+6
+]
+],
+"grc:4095": [
+[
+"trinkt",
+4
+],
+[
+"z trinke",
+2
+],
+[
+"öppis z trinke",
+1
+],
+[
+"het trunke",
+1
+],
+[
+"trinket",
+1
+],
+[
+"trinke",
+1
+],
+[
+"söll i trinke",
+1
+]
+],
+"grc:4097": [
+[
+"het me verchouft",
+1
+]
+],
+"grc:4098": [
+[
+"isch si gfalle",
+1
+],
+[
+"fallt",
+1
+],
+[
+"gfalle",
+1
+]
+],
+"grc:4100": [
+[
+"gloubt",
+14
+],
+[
+"gloube",
+12
+],
+[
+"dihr gloubet",
+9
+],
+[
+"gloubet",
+7
+],
+[
+"hei gloubt",
+7
+],
+[
+"gloubsch du",
+4
+],
+[
+"gloubet dihr",
+3
+],
+[
+"hei ggloubt",
+2
+]
+],
+"grc:4101": [
+[
+"ächts",
+1
+]
+],
+"grc:4102": [
+[
+"gloube",
+6
+],
+[
+"e gloube",
+2
+]
+],
+"grc:4103": [
+[
+"gloub",
+1
+],
+[
+"a di glöubige",
+1
+],
+[
+"tröi",
+1
+]
+],
+"grc:4105": [
+[
+"er verfüert",
+1
+],
+[
+"heit nech la verfüere",
+1
+]
+],
+"grc:4106": [
+[
+"anderi z verfüere",
+1
+]
+],
+"grc:4114": [
+[
+"breit",
+1
+]
+],
+"grc:4119": [
+[
+"meh",
+3
+],
+[
+"no meh",
+2
+]
+],
+"grc:4120": [
+[
+"hei gflochte",
+1
+]
+],
+"grc:4123": [
+[
+"habsüchtig isch",
+1
+]
+],
+"grc:4124": [
+[
+"hei nie gnue",
+1
+],
+[
+"vo habsucht",
+1
+]
+],
+"grc:4125": [
+[
+"syte",
+4
+]
+],
+"grc:4128": [
+[
+"vili",
+1
+],
+[
+"so vil sy drin gsi",
+1
+]
+],
+"grc:4133": [
+[
+"aber",
+1
+]
+],
+"grc:4134": [
+[
+"voll",
+1
+]
+],
+"grc:4137": [
+[
+"het sech müesse erfülle",
+3
+],
+[
+"ganz erfüllt",
+2
+],
+[
+"sech erfüllt",
+2
+],
+[
+"het sech erfüllt",
+2
+],
+[
+"und jitz isch si ganz erfüllt",
+1
+],
+[
+"cho isch",
+1
+],
+[
+"isch voll gsi",
+1
+],
+[
+"es mues sech erfülle",
+1
+]
+],
+"grc:4138": [
+[
+"rychtum",
+1
+],
+[
+"wo erfüllt isch",
+1
+],
+[
+"und i ire isch ganzi fülli",
+1
+],
+[
+"fülli",
+1
+],
+[
+"volle",
+1
+]
+],
+"grc:4139": [
+[
+"i der neechi",
+1
+],
+[
+"mitmönsch",
+1
+]
+],
+"grc:4142": [
+[
+"schiffli",
+4
+]
+],
+"grc:4143": [
+[
+"schiff",
+6
+],
+[
+"nes schiff",
+1
+]
+],
+"grc:4145": [
+[
+"rych",
+1
+]
+],
+"grc:4149": [
+[
+"rychtum",
+2
+],
+[
+"rych isch",
+1
+],
+[
+"rych",
+1
+],
+[
+"wi rych isch",
+1
+]
+],
+"grc:4151": [
+[
+"geischt",
+29
+],
+[
+"e geischt",
+3
+],
+[
+"der geischt",
+2
+],
+[
+"geischt geischt",
+1
+],
+[
+"luft",
+1
+],
+[
+"innerschte",
+1
+]
+],
+"grc:4152": [
+[
+"geischtleche",
+2
+],
+[
+"geischtermächt",
+1
+]
+],
+"grc:4154": [
+[
+"wäit",
+1
+],
+[
+"es isch ggange",
+1
+]
+],
+"grc:4159": [
+[
+"wohär",
+10
+],
+[
+"wohär dass",
+2
+],
+[
+"wo",
+1
+]
+],
+"grc:4160": [
+[
+"mache",
+9
+],
+[
+"er gmacht het",
+8
+],
+[
+"macht",
+7
+],
+[
+"tue",
+6
+],
+[
+"tuet",
+5
+],
+[
+"i gmacht ha",
+4
+],
+[
+"het gmacht",
+4
+],
+[
+"i mache",
+3
+]
+],
+"grc:4161": [
+[
+"wärk",
+1
+]
+],
+"grc:4165": [
+[
+"hüet",
+1
+]
+],
+"grc:4166": [
+[
+"hirt",
+5
+],
+[
+"der hirt",
+1
+],
+[
+"als hirte",
+1
+]
+],
+"grc:4167": [
+[
+"härde",
+1
+]
+],
+"grc:4169": [
+[
+"was für ne",
+2
+],
+[
+"welem",
+1
+],
+[
+"mit was für",
+1
+]
+],
+"grc:417": [
+[
+"e luft",
+1
+],
+[
+"vo luft",
+1
+]
+],
+"grc:4172": [
+[
+"stadt",
+6
+],
+[
+"nere stadt",
+1
+],
+[
+"ne stadt",
+1
+]
+],
+"grc:4174": [
+[
+"volk",
+1
+]
+],
+"grc:4178": [
+[
+"mängisch",
+1
+]
+],
+"grc:4182": [
+[
+"wi rych und vilfältig isch",
+1
+]
+],
+"grc:4183": [
+[
+"vil",
+19
+],
+[
+"vili",
+11
+],
+[
+"vil lüt",
+3
+],
+[
+"lang",
+2
+],
+[
+"vile",
+1
+],
+[
+"so starch",
+1
+]
+],
+"grc:4186": [
+[
+"tüürs",
+1
+]
+],
+"grc:4189": [
+[
+"böse",
+1
+]
+],
+"grc:4190": [
+[
+"bös",
+3
+],
+[
+"böse",
+3
+]
+],
+"grc:4198": [
+[
+"gang",
+3
+],
+[
+"isch ggange",
+2
+],
+[
+"gange",
+2
+],
+[
+"i gange",
+2
+],
+[
+"häre",
+1
+],
+[
+"go",
+1
+],
+[
+"isch use ggange",
+1
+],
+[
+"geit er",
+1
+]
+],
+"grc:4202": [
+[
+"unzucht",
+1
+],
+[
+"vo umehuere",
+1
+]
+],
+"grc:4205": [
+[
+"wo umehueret",
+1
+]
+],
+"grc:421": [
+[
+"wo kei mönsch ganz cha begryffe",
+1
+]
+],
+"grc:4210": [
+[
+"purpurmantel",
+2
+]
+],
+"grc:4213": [
+[
+"ds trinke",
+1
+]
+],
+"grc:4215": [
+[
+"ström",
+1
+]
+],
+"grc:4218": [
+[
+"früecher",
+4
+],
+[
+"vorhär",
+1
+],
+[
+"einisch",
+1
+],
+[
+"je",
+1
+]
+],
+"grc:4219": [
+[
+"wenn",
+1
+]
+],
+"grc:4220": [
+[
+"öb öb",
+1
+]
+],
+"grc:4221": [
+[
+"bächer",
+1
+]
+],
+"grc:4226": [
+[
+"wo",
+10
+],
+[
+"won",
+3
+],
+[
+"wohi",
+3
+],
+[
+"wohi n",
+2
+],
+[
+"wohäre dass",
+1
+]
+],
+"grc:4228": [
+[
+"füess",
+14
+],
+[
+"füesse",
+1
+],
+[
+"se",
+1
+]
+],
+"grc:4232": [
+[
+"palascht vom landvogt",
+2
+],
+[
+"palascht",
+2
+]
+],
+"grc:4238": [
+[
+"tuet",
+1
+],
+[
+"und gmacht hei",
+1
+],
+[
+"i mache",
+1
+]
+],
+"grc:424": [
+[
+"isch ufe gstige",
+1
+]
+],
+"grc:4240": [
+[
+"fründlech",
+1
+]
+],
+"grc:4241": [
+[
+"sech s ghört",
+1
+]
+],
+"grc:4243": [
+[
+"bin i botschafter",
+1
+]
+],
+"grc:4245": [
+[
+"eltischte",
+1
+]
+],
+"grc:4250": [
+[
+"bevor",
+3
+]
+],
+"grc:4253": [
+[
+"vor",
+5
+],
+[
+"bevor",
+2
+],
+[
+"no bevor",
+1
+],
+[
+"es isch churz vor gsi",
+1
+],
+[
+"scho vor",
+1
+]
+],
+"grc:4262": [
+[
+"schaftor",
+1
+]
+],
+"grc:4263": [
+[
+"schaf",
+18
+],
+[
+"schafpferch",
+1
+]
+],
+"grc:4270": [
+[
+"i s scho gschribe ha",
+1
+]
+],
+"grc:4276": [
+[
+"zersch ghoffet hei",
+1
+]
+],
+"grc:4282": [
+[
+"het zum voruus parat gmacht",
+1
+]
+],
+"grc:4286": [
+[
+"em plan",
+1
+],
+[
+"het er s vorgha",
+1
+]
+],
+"grc:430": [
+[
+"und traget",
+1
+]
+],
+"grc:4309": [
+[
+"het er zum voruus bestimmt",
+1
+],
+[
+"mir sy derzue zum voruus bestimmt",
+1
+]
+],
+"grc:4314": [
+[
+"zu",
+28
+],
+[
+"zuen",
+22
+],
+[
+"zum",
+20
+],
+[
+"zue",
+10
+],
+[
+"gäge",
+6
+],
+[
+"bi",
+3
+],
+[
+"zunenand",
+3
+],
+[
+"bim",
+3
+]
+],
+"grc:4318": [
+[
+"cho",
+1
+],
+[
+"zu gott cho",
+1
+]
+],
+"grc:4319": [
+[
+"bättler",
+1
+],
+[
+"bbättlet het",
+1
+]
+],
+"grc:433": [
+[
+"passe zue nech",
+1
+]
+],
+"grc:4334": [
+[
+"sy cho",
+1
+]
+],
+"grc:4335": [
+[
+"gebätt",
+2
+]
+],
+"grc:4336": [
+[
+"bättet",
+1
+]
+],
+"grc:4343": [
+[
+"und häbet düre",
+1
+]
+],
+"grc:4347": [
+[
+"hanget",
+1
+]
+],
+"grc:435": [
+[
+"manne",
+6
+],
+[
+"maa",
+4
+],
+[
+"vo mene maa",
+1
+],
+[
+"e maa",
+1
+],
+[
+"mönsch",
+1
+],
+[
+"der maa",
+1
+],
+[
+"irem maa",
+1
+]
+],
+"grc:4350": [
+[
+"stolperet er",
+2
+]
+],
+"grc:4352": [
+[
+"aabätte",
+2
+],
+[
+"hei aabbättet",
+1
+],
+[
+"me aabätte",
+1
+],
+[
+"dihr wärdet aabätte",
+1
+],
+[
+"bättet aa",
+1
+],
+[
+"bätte aa",
+1
+],
+[
+"aabätte aabätte",
+1
+],
+[
+"ihn aabätte",
+1
+]
+],
+"grc:436": [
+[
+"widerstand leischte",
+1
+]
+],
+"grc:4371": [
+[
+"fisch",
+1
+]
+],
+"grc:4374": [
+[
+"erwysi dermit",
+1
+],
+[
+"und ghebt",
+1
+]
+],
+"grc:4376": [
+[
+"als gab",
+1
+]
+],
+"grc:4382": [
+[
+"parteiisch",
+1
+]
+],
+"grc:4386": [
+[
+"vorhär",
+2
+],
+[
+"früecher einisch",
+1
+]
+],
+"grc:4387": [
+[
+"früechere",
+1
+]
+],
+"grc:4388": [
+[
+"het er sech vorgno",
+1
+]
+],
+"grc:439": [
+[
+"es cholefüür",
+2
+]
+],
+"grc:4390": [
+[
+"isch gsprunge",
+1
+]
+],
+"grc:4392": [
+[
+"usred",
+1
+]
+],
+"grc:4395": [
+[
+"het er prophezeit",
+1
+]
+],
+"grc:4396": [
+[
+"prophet",
+7
+],
+[
+"prophete",
+4
+],
+[
+"e prophet",
+3
+],
+[
+"und prophete",
+1
+],
+[
+"prophete o",
+1
+],
+[
+"als prophete",
+1
+]
+],
+"grc:4404": [
+[
+"am morge früe",
+1
+],
+[
+"ganz früech am morge",
+1
+]
+],
+"grc:4405": [
+[
+"morge",
+1
+]
+],
+"grc:441": [
+[
+"dihr de mönsche wettet gfalle",
+1
+]
+],
+"grc:4412": [
+[
+"zersch",
+4
+],
+[
+"vor",
+1
+]
+],
+"grc:4413": [
+[
+"zersch",
+3
+],
+[
+"scho vor",
+2
+],
+[
+"erschte",
+2
+],
+[
+"als erschte",
+1
+],
+[
+"aafang",
+1
+],
+[
+"früecher einisch",
+1
+]
+],
+"grc:4418": [
+[
+"fuess",
+1
+]
+],
+"grc:4427": [
+[
+"spöiz",
+1
+]
+],
+"grc:4429": [
+[
+"het er gspöit",
+1
+]
+],
+"grc:443": [
+[
+"e mörder",
+1
+]
+],
+"grc:4434": [
+[
+"arme",
+2
+],
+[
+"den arme",
+1
+],
+[
+"de arme",
+1
+]
+],
+"grc:444": [
+[
+"mönsch",
+18
+],
+[
+"mönschesuhn",
+12
+],
+[
+"e mönsch",
+8
+],
+[
+"mönsche",
+7
+],
+[
+"maa",
+7
+],
+[
+"e maa",
+4
+],
+[
+"lüt",
+3
+],
+[
+"e bueb",
+2
+]
+],
+"grc:4441": [
+[
+"da het er gfragt",
+1
+]
+],
+"grc:4442": [
+[
+"füür",
+1
+]
+],
+"grc:4446": [
+[
+"fieber",
+1
+]
+],
+"grc:4448": [
+[
+"füürige",
+1
+]
+],
+"grc:4453": [
+[
+"verchouft hei",
+1
+],
+[
+"tubehändler",
+1
+]
+],
+"grc:4454": [
+[
+"emne eselsfüli",
+1
+]
+],
+"grc:4455": [
+[
+"je",
+1
+],
+[
+"nie",
+1
+],
+[
+"no nie",
+1
+]
+],
+"grc:4456": [
+[
+"hert gmacht",
+1
+]
+],
+"grc:4457": [
+[
+"hert worden isch",
+1
+]
+],
+"grc:4459": [
+[
+"wi",
+17
+],
+[
+"wi n",
+1
+],
+[
+"wiso",
+1
+],
+[
+"wiso dass",
+1
+],
+[
+"wi dass",
+1
+]
+],
+"grc:4461": [
+[
+"rabbi",
+8
+]
+],
+"grc:4462": [
+[
+"rabbuni",
+1
+]
+],
+"grc:447": [
+[
+"und löt sy",
+1
+]
+],
+"grc:4475": [
+[
+"e chlapf",
+1
+],
+[
+"chläpf",
+1
+]
+],
+"grc:4482": [
+[
+"fliesse",
+1
+]
+],
+"grc:4487": [
+[
+"wort",
+11
+],
+[
+"ds wort",
+2
+],
+[
+"so",
+1
+]
+],
+"grc:4492": [
+[
+"dihr syt verwurzlet",
+1
+]
+],
+"grc:450": [
+[
+"wecke uf",
+3
+],
+[
+"dass i uferwecke",
+1
+],
+[
+"wird uferstah",
+1
+],
+[
+"er uferstah wird",
+1
+],
+[
+"ufgstanden",
+1
+],
+[
+"ufersta",
+1
+],
+[
+"stand uuf",
+1
+]
+],
+"grc:4512": [
+[
+"rümpf",
+1
+]
+],
+"grc:4514": [
+[
+"römer",
+1
+]
+],
+"grc:4515": [
+[
+"latynisch",
+1
+]
+],
+"grc:452": [
+[
+"hannas",
+2
+]
+],
+"grc:4521": [
+[
+"sabbat",
+9
+],
+[
+"e sabbat",
+1
+],
+[
+"grad sabbat",
+1
+],
+[
+"wuche",
+1
+],
+[
+"vo der wuche",
+1
+]
+],
+"grc:4530": [
+[
+"salim",
+1
+]
+],
+"grc:4540": [
+[
+"samarie",
+3
+]
+],
+"grc:4541": [
+[
+"samaritaner",
+2
+],
+[
+"mit de samaritaner",
+1
+],
+[
+"e samaritaner",
+1
+]
+],
+"grc:4542": [
+[
+"samaritanerin",
+2
+]
+],
+"grc:455": [
+[
+"ufta het",
+3
+],
+[
+"het er ufta",
+2
+],
+[
+"offe",
+1
+],
+[
+"sy ufggange",
+1
+],
+[
+"er het ufta",
+1
+],
+[
+"tuet uf",
+1
+],
+[
+"uftue",
+1
+],
+[
+"het doch ufta",
+1
+]
+],
+"grc:4550": [
+[
+"wüeschts",
+1
+]
+],
+"grc:4561": [
+[
+"fleisch",
+10
+],
+[
+"vom fleisch",
+1
+],
+[
+"mönsch",
+1
+],
+[
+"fleisch fleisch",
+1
+],
+[
+"mönschlechem maas",
+1
+],
+[
+"mönsche",
+1
+],
+[
+"natürleche",
+1
+],
+[
+"üse körper",
+1
+]
+],
+"grc:4567": [
+[
+"satan",
+1
+]
+],
+"grc:457": [
+[
+"i uftue",
+1
+]
+],
+"grc:4570": [
+[
+"lösche",
+1
+]
+],
+"grc:4572": [
+[
+"di sälber",
+3
+],
+[
+"di",
+3
+],
+[
+"dy eigete",
+1
+],
+[
+"dir",
+1
+]
+],
+"grc:4591": [
+[
+"für aazdüte",
+2
+],
+[
+"aadütet",
+1
+]
+],
+"grc:4592": [
+[
+"zeiche",
+15
+],
+[
+"isch ds zeiche gsi",
+1
+],
+[
+"das zeiche",
+1
+]
+],
+"grc:4611": [
+[
+"schiloach",
+2
+]
+],
+"grc:4613": [
+[
+"der simon",
+13
+],
+[
+"simon",
+7
+],
+[
+"vom simon",
+2
+],
+[
+"em suhn vom simon",
+2
+],
+[
+"der suhn vom simon",
+1
+]
+],
+"grc:4621": [
+[
+"weizechorn",
+1
+]
+],
+"grc:4622": [
+[
+"zion",
+1
+]
+],
+"grc:4624": [
+[
+"ergeret",
+1
+],
+[
+"dihr abfallet",
+1
+]
+],
+"grc:4628": [
+[
+"bei",
+3
+]
+],
+"grc:4632": [
+[
+"es gfäss",
+1
+]
+],
+"grc:4634": [
+[
+"loubhüttefescht",
+1
+]
+],
+"grc:4637": [
+[
+"het gwohnt",
+1
+]
+],
+"grc:4642": [
+[
+"herts",
+1
+]
+],
+"grc:4650": [
+[
+"jagt se usenand",
+1
+],
+[
+"dihr usenandgjagt wärdet",
+1
+]
+],
+"grc:4653": [
+[
+"fyschteri",
+4
+],
+[
+"fyschter",
+2
+],
+[
+"fyschtere",
+1
+],
+[
+"d fyschteri",
+1
+]
+],
+"grc:4655": [
+[
+"fyschteri",
+4
+]
+],
+"grc:4656": [
+[
+"si sy fyschter worde",
+1
+]
+],
+"grc:4666": [
+[
+"vo myrrhe",
+1
+]
+],
+"grc:4671": [
+[
+"dyni",
+2
+]
+],
+"grc:4672": [
+[
+"salomo",
+1
+]
+],
+"grc:4674": [
+[
+"dys",
+3
+],
+[
+"du",
+1
+],
+[
+"dys eigete",
+1
+]
+],
+"grc:4676": [
+[
+"mit emene tuech",
+1
+],
+[
+"schweisstuech das",
+1
+]
+],
+"grc:4678": [
+[
+"wysheit",
+2
+],
+[
+"vo wysheit",
+1
+]
+],
+"grc:4680": [
+[
+"gschydi",
+1
+]
+],
+"grc:4686": [
+[
+"abteilig soldate",
+2
+]
+],
+"grc:4687": [
+[
+"sääit",
+2
+]
+],
+"grc:4690": [
+[
+"nachkomme",
+3
+]
+],
+"grc:4693": [
+[
+"e höli",
+1
+]
+],
+"grc:4696": [
+[
+"fläcke",
+1
+]
+],
+"grc:4699": [
+[
+"e schwumm",
+1
+]
+],
+"grc:4704": [
+[
+"setzet nech derfür y",
+1
+]
+],
+"grc:4712": [
+[
+"stadie öppe km wyt",
+1
+],
+[
+"stadie knapp km",
+1
+]
+],
+"grc:4716": [
+[
+"chrüz",
+5
+]
+],
+"grc:4717": [
+[
+"a ds chrüz mit ihm a ds chrüz mit ihm",
+1
+],
+[
+"chrüziget ne",
+1
+],
+[
+"z chrüzige",
+1
+],
+[
+"a ds chrüz",
+1
+],
+[
+"söll i chrüzige",
+1
+],
+[
+"er gchrüziget wärdi",
+1
+],
+[
+"hei si gchrüziget",
+1
+],
+[
+"gchrüziget worden isch",
+1
+]
+],
+"grc:473": [
+[
+"über",
+1
+],
+[
+"drum",
+1
+]
+],
+"grc:4735": [
+[
+"e chranz",
+1
+],
+[
+"dornechranz",
+1
+]
+],
+"grc:4738": [
+[
+"bruscht",
+1
+]
+],
+"grc:4739": [
+[
+"steit eine",
+1
+],
+[
+"het gstande",
+1
+]
+],
+"grc:4745": [
+[
+"halle",
+2
+]
+],
+"grc:4750": [
+[
+"muul",
+3
+]
+],
+"grc:4757": [
+[
+"soldate",
+5
+],
+[
+"soldat",
+1
+]
+],
+"grc:4762": [
+[
+"het sech umgchehrt",
+1
+],
+[
+"sech umchehre",
+1
+],
+[
+"het si sech umgchehrt",
+1
+],
+[
+"da chehrt sech um",
+1
+]
+],
+"grc:4771": [
+[
+"nech",
+123
+],
+[
+"dihr",
+79
+],
+[
+"du",
+56
+],
+[
+"öich",
+42
+],
+[
+"di",
+28
+],
+[
+"dir",
+20
+],
+[
+"der",
+15
+],
+[
+"dy",
+14
+]
+],
+"grc:4773": [
+[
+"e verwandte",
+1
+]
+],
+"grc:4776": [
+[
+"mit ihm la sitze",
+1
+]
+],
+"grc:4789": [
+[
+"erbe mit",
+1
+]
+],
+"grc:4790": [
+[
+"machet mit bi",
+1
+]
+],
+"grc:4798": [
+[
+"wei z tüe ha",
+1
+]
+],
+"grc:48": [
+[
+"z reinige",
+1
+]
+],
+"grc:4806": [
+[
+"dass er mit zäme läbig gmacht het",
+1
+]
+],
+"grc:4808": [
+[
+"fygeboum",
+2
+]
+],
+"grc:4815": [
+[
+"hei packt",
+1
+]
+],
+"grc:4822": [
+[
+"binenand blybt",
+1
+]
+],
+"grc:4823": [
+[
+"der rat ggä het",
+1
+]
+],
+"grc:4827": [
+[
+"andere jünger",
+1
+]
+],
+"grc:483": [
+[
+"stellt sech gäge",
+1
+]
+],
+"grc:4830": [
+[
+"hei o teil a",
+1
+],
+[
+"gmeinsami sach mit",
+1
+]
+],
+"grc:4847": [
+[
+"mit zum glyche volk",
+1
+]
+],
+"grc:4851": [
+[
+"es besser isch",
+1
+],
+[
+"es isch besser",
+1
+],
+[
+"syg besser",
+1
+]
+],
+"grc:4862": [
+[
+"mit",
+3
+],
+[
+"zäme mit",
+1
+],
+[
+"mitsamt",
+1
+]
+],
+"grc:4863": [
+[
+"samlet",
+1
+],
+[
+"läset zäme",
+1
+],
+[
+"si hei se zämegläse",
+1
+],
+[
+"hei zämegrüeft",
+1
+],
+[
+"er zämebringt",
+1
+],
+[
+"me list zäme",
+1
+],
+[
+"zämecho isch",
+1
+]
+],
+"grc:4864": [
+[
+"der synagoge",
+1
+],
+[
+"de synagoge",
+1
+]
+],
+"grc:4883": [
+[
+"isch zämegsetzt",
+1
+],
+[
+"chunt s dass zämepasst",
+1
+]
+],
+"grc:4886": [
+[
+"band wo nech zämehet",
+1
+]
+],
+"grc:4891": [
+[
+"er het is mit ihm uferweckt",
+1
+]
+],
+"grc:4892": [
+[
+"der höch rat",
+1
+]
+],
+"grc:4897": [
+[
+"gstigen isch",
+1
+],
+[
+"isch ynecho",
+1
+]
+],
+"grc:4905": [
+[
+"wo härecho sy",
+1
+],
+[
+"zämechöme",
+1
+]
+],
+"grc:4907": [
+[
+"begriffe ha",
+1
+]
+],
+"grc:4914": [
+[
+"der bruuch",
+1
+]
+],
+"grc:4920": [
+[
+"begryffet",
+1
+]
+],
+"grc:4925": [
+[
+"wärdet mit ufbbouet",
+1
+]
+],
+"grc:4934": [
+[
+"hei abgmacht gha",
+1
+]
+],
+"grc:4937": [
+[
+"me wird bräche",
+1
+]
+],
+"grc:4951": [
+[
+"und hei nachegschleipft",
+1
+]
+],
+"grc:4954": [
+[
+"si ghöre zum glyche lyb",
+1
+]
+],
+"grc:4957": [
+[
+"wo zäme gchrüziget worden isch",
+1
+]
+],
+"grc:4965": [
+[
+"sychar",
+1
+]
+],
+"grc:4972": [
+[
+"syt dihr versiglet worde",
+2
+],
+[
+"het mit sym sigel bestätigt",
+1
+],
+[
+"het sys sigel ddrückt",
+1
+]
+],
+"grc:4977": [
+[
+"mir wei verrysse",
+1
+],
+[
+"isch verrisse",
+1
+]
+],
+"grc:4978": [
+[
+"e spaltig",
+1
+],
+[
+"sech nid einig",
+1
+],
+[
+"nid einig",
+1
+]
+],
+"grc:4979": [
+[
+"seili",
+1
+]
+],
+"grc:4982": [
+[
+"grettet",
+2
+],
+[
+"grettet wird",
+1
+],
+[
+"grettet wärdet",
+1
+],
+[
+"wird grettet",
+1
+],
+[
+"de wird er wider gsund",
+1
+],
+[
+"rett",
+1
+],
+[
+"z rette",
+1
+]
+],
+"grc:4983": [
+[
+"lyb",
+10
+],
+[
+"lychnam",
+3
+],
+[
+"lychname",
+1
+],
+[
+"sym lyb",
+1
+]
+],
+"grc:4990": [
+[
+"retter",
+1
+],
+[
+"isch der retter",
+1
+]
+],
+"grc:4991": [
+[
+"rettig",
+1
+],
+[
+"wo rettet",
+1
+]
+],
+"grc:4992": [
+[
+"rettig",
+1
+]
+],
+"grc:501": [
+[
+"schöpfet",
+1
+],
+[
+"gschöpft hei",
+1
+],
+[
+"für z hole",
+1
+],
+[
+"wasser hole",
+1
+]
+],
+"grc:5012": [
+[
+"syt bescheide",
+1
+]
+],
+"grc:5015": [
+[
+"söll erchlüpfe",
+2
+],
+[
+"sech bewegt",
+1
+],
+[
+"isch ganz dürenand cho",
+1
+],
+[
+"isch ganz ufgwüelt",
+1
+],
+[
+"isch ufgwüehlt gsi",
+1
+]
+],
+"grc:502": [
+[
+"chübel",
+1
+]
+],
+"grc:5030": [
+[
+"gleitig",
+1
+]
+],
+"grc:5032": [
+[
+"gschwind",
+1
+],
+[
+"gschwinder",
+1
+]
+],
+"grc:5035": [
+[
+"gleitig",
+1
+]
+],
+"grc:5037": [
+[
+"und",
+2
+]
+],
+"grc:5040": [
+[
+"liebi chinder",
+1
+]
+],
+"grc:5043": [
+[
+"chinder",
+7
+],
+[
+"syni chinder",
+1
+]
+],
+"grc:5046": [
+[
+"erwachsene vollkommene",
+1
+]
+],
+"grc:5048": [
+[
+"dass i z änd füere",
+1
+],
+[
+"i usfüere",
+1
+],
+[
+"i ha usgfüert",
+1
+],
+[
+"vollkomme",
+1
+],
+[
+"sech ganz erfüllt",
+1
+]
+],
+"grc:5053": [
+[
+"gstorbene",
+1
+]
+],
+"grc:5055": [
+[
+"vollbracht isch",
+1
+],
+[
+"es isch vollbracht",
+1
+]
+],
+"grc:5056": [
+[
+"zletscht",
+1
+]
+],
+"grc:5059": [
+[
+"wunder",
+1
+]
+],
+"grc:5062": [
+[
+"sächsevierzg",
+1
+]
+],
+"grc:5064": [
+[
+"vier",
+2
+]
+],
+"grc:5066": [
+[
+"scho vier tag tot",
+1
+]
+],
+"grc:507": [
+[
+"obenuus",
+1
+],
+[
+"obe",
+1
+]
+],
+"grc:5072": [
+[
+"vier monet",
+1
+]
+],
+"grc:5083": [
+[
+"a feschthaltet",
+2
+],
+[
+"hesch bhalte",
+1
+],
+[
+"halte mi a",
+1
+],
+[
+"er hautet",
+1
+],
+[
+"si het bhalte",
+1
+],
+[
+"de haltet dihr",
+1
+],
+[
+"haltet",
+1
+],
+[
+"de haltet er sech a",
+1
+]
+],
+"grc:5085": [
+[
+"tiberias",
+2
+],
+[
+"das isch der see vo tiberias",
+1
+]
+],
+"grc:5087": [
+[
+"i gibe dra",
+2
+],
+[
+"si häregleit hei",
+2
+],
+[
+"tuet uf",
+1
+],
+[
+"git dra",
+1
+],
+[
+"dragibe",
+1
+],
+[
+"gibe dra",
+1
+],
+[
+"drazgä",
+1
+],
+[
+"heit dihr higleit",
+1
+]
+],
+"grc:5088": [
+[
+"am gebären isch",
+1
+]
+],
+"grc:509": [
+[
+"nöi",
+2
+],
+[
+"vo obe",
+2
+],
+[
+"obe",
+1
+]
+],
+"grc:5091": [
+[
+"ehre",
+1
+],
+[
+"si ehre",
+1
+],
+[
+"ehrt",
+1
+],
+[
+"dä ehrt o",
+1
+],
+[
+"i ehre",
+1
+],
+[
+"de wird ehre",
+1
+],
+[
+"ehr",
+1
+]
+],
+"grc:5092": [
+[
+"ehr",
+1
+]
+],
+"grc:5100": [
+[
+"öpper",
+19
+],
+[
+"es paar",
+7
+],
+[
+"öppis",
+6
+],
+[
+"eine",
+5
+],
+[
+"o",
+2
+],
+[
+"wär",
+2
+],
+[
+"was",
+2
+],
+[
+"wäm",
+2
+]
+],
+"grc:5101": [
+[
+"was",
+34
+],
+[
+"wär",
+18
+],
+[
+"wiso",
+9
+],
+[
+"wän",
+4
+],
+[
+"was geit das aa",
+3
+],
+[
+"wäm",
+3
+],
+[
+"wi",
+3
+],
+[
+"was für nes",
+2
+]
+],
+"grc:5102": [
+[
+"ne inschrift",
+1
+],
+[
+"inschrift",
+1
+]
+],
+"grc:5108": [
+[
+"settigi eso",
+1
+],
+[
+"settigi froue",
+1
+],
+[
+"settigi",
+1
+],
+[
+"derigs",
+1
+]
+],
+"grc:5111": [
+[
+"het gwagt",
+1
+]
+],
+"grc:5117": [
+[
+"ort",
+10
+],
+[
+"däm ort",
+2
+],
+[
+"e platz",
+2
+],
+[
+"tämpel",
+1
+],
+[
+"dert",
+1
+],
+[
+"spure",
+1
+],
+[
+"glägeheit",
+1
+]
+],
+"grc:5118": [
+[
+"so vil",
+2
+],
+[
+"so vil lüt",
+1
+],
+[
+"so",
+1
+]
+],
+"grc:5119": [
+[
+"du",
+3
+],
+[
+"da",
+2
+],
+[
+"de",
+1
+],
+[
+"denn",
+1
+]
+],
+"grc:5132": [
+[
+"tische",
+1
+]
+],
+"grc:514": [
+[
+"wärt",
+1
+]
+],
+"grc:5140": [
+[
+"dreine",
+2
+],
+[
+"drüü",
+1
+],
+[
+"hundertdrüefüfzg stück",
+1
+]
+],
+"grc:5143": [
+[
+"springt si",
+1
+],
+[
+"sy gsprunge",
+1
+]
+],
+"grc:5144": [
+[
+"achtedryssg",
+1
+],
+[
+"dryssg",
+1
+]
+],
+"grc:5145": [
+[
+"für drühundert",
+1
+]
+],
+"grc:5151": [
+[
+"drümal",
+1
+]
+],
+"grc:5154": [
+[
+"dritte mal",
+2
+],
+[
+"dritte",
+1
+],
+[
+"ds dritte mal",
+1
+]
+],
+"grc:5156": [
+[
+"zittere",
+1
+]
+],
+"grc:516": [
+[
+"wo wärt isch",
+1
+]
+],
+"grc:5160": [
+[
+"ässe",
+1
+]
+],
+"grc:5176": [
+[
+"isst",
+5
+]
+],
+"grc:5179": [
+[
+"spure",
+1
+]
+],
+"grc:518": [
+[
+"de sägen i",
+1
+],
+[
+"brichtet si het ne verzellt",
+1
+]
+],
+"grc:5185": [
+[
+"blind",
+9
+],
+[
+"blinde",
+2
+],
+[
+"blindi",
+1
+],
+[
+"wo blind isch gsi",
+1
+],
+[
+"blind isch gsi",
+1
+],
+[
+"eim blind",
+1
+],
+[
+"de blinde",
+1
+]
+],
+"grc:5186": [
+[
+"er het blind gmacht",
+1
+]
+],
+"grc:5190": [
+[
+"der tychikus",
+1
+]
+],
+"grc:5199": [
+[
+"gsund",
+6
+]
+],
+"grc:52": [
+[
+"nüüt dervo wüsse",
+1
+]
+],
+"grc:5201": [
+[
+"wasserchrüeg",
+1
+],
+[
+"chrüeg",
+1
+],
+[
+"chrueg",
+1
+]
+],
+"grc:5204": [
+[
+"wasser",
+20
+],
+[
+"mit wasser",
+1
+],
+[
+"vo läbeswasser",
+1
+]
+],
+"grc:5206": [
+[
+"mir als sühn ygsetzt wärde",
+1
+]
+],
+"grc:5207": [
+[
+"suhn",
+36
+],
+[
+"mönschesuhn",
+12
+],
+[
+"mönsche",
+3
+],
+[
+"der suhn",
+2
+],
+[
+"sy suhn",
+2
+],
+[
+"söhn",
+1
+],
+[
+"der mönschesuhn",
+1
+],
+[
+"chinder",
+1
+]
+],
+"grc:5212": [
+[
+"öiem",
+2
+],
+[
+"für öich",
+1
+]
+],
+"grc:5215": [
+[
+"loblieder",
+1
+]
+],
+"grc:5217": [
+[
+"i gange",
+6
+],
+[
+"gang",
+4
+],
+[
+"gange",
+4
+],
+[
+"gah",
+2
+],
+[
+"gangen i",
+2
+],
+[
+"er geit",
+1
+],
+[
+"si hei welle",
+1
+],
+[
+"gange furt",
+1
+]
+],
+"grc:5219": [
+[
+"folget",
+1
+],
+[
+"folget dihr würdet folge",
+1
+]
+],
+"grc:5221": [
+[
+"sy ebcho",
+1
+],
+[
+"isch si eggäge ggange",
+1
+],
+[
+"eggäge cho isch",
+1
+],
+[
+"sy eggäge cho",
+1
+]
+],
+"grc:5222": [
+[
+"eggäge",
+1
+]
+],
+"grc:5228": [
+[
+"für",
+18
+],
+[
+"vo",
+1
+],
+[
+"zur",
+1
+],
+[
+"über",
+1
+],
+[
+"meh",
+1
+],
+[
+"und für",
+1
+]
+],
+"grc:5228+1537+4053": [
+[
+"vil vil",
+1
+]
+],
+"grc:5231": [
+[
+"wyt über über über",
+1
+],
+[
+"höch über uus",
+1
+]
+],
+"grc:5235": [
+[
+"überuus",
+2
+],
+[
+"wo wyt über alls usegeit",
+1
+]
+],
+"grc:524": [
+[
+"hei jedes gfüel verlore",
+1
+]
+],
+"grc:5257": [
+[
+"diener",
+9
+]
+],
+"grc:5258": [
+[
+"schlaf",
+1
+]
+],
+"grc:5259": [
+[
+"under",
+2
+],
+[
+"vo",
+1
+],
+[
+"die",
+1
+],
+[
+"vom",
+1
+]
+],
+"grc:526": [
+[
+"dihr heit nid ghört",
+1
+],
+[
+"und frömd worde für",
+1
+]
+],
+"grc:5262": [
+[
+"es vorbild",
+1
+]
+],
+"grc:5265": [
+[
+"als schue a",
+1
+]
+],
+"grc:5266": [
+[
+"sandalen",
+1
+]
+],
+"grc:5270": [
+[
+"under",
+1
+]
+],
+"grc:5279": [
+[
+"bringt wider i sinn",
+1
+]
+],
+"grc:5293": [
+[
+"het gott gleit",
+1
+],
+[
+"underziet nech",
+1
+],
+[
+"sech underziet sölle sech underzie",
+1
+]
+],
+"grc:5301": [
+[
+"uf ne ysopstängel",
+1
+]
+],
+"grc:5302": [
+[
+"wo usggangen isch",
+1
+]
+],
+"grc:5305": [
+[
+"speter",
+1
+]
+],
+"grc:5307": [
+[
+"gwobe",
+1
+]
+],
+"grc:5311": [
+[
+"höch",
+1
+],
+[
+"d höchi",
+1
+]
+],
+"grc:5312": [
+[
+"höch ufgrichtet het",
+1
+],
+[
+"höch ufgrichtet wärde",
+1
+],
+[
+"dihr heit ufeglüpft",
+1
+],
+[
+"ufeglüpft wirde",
+1
+],
+[
+"ufeglüpft wärde",
+1
+]
+],
+"grc:5315": [
+[
+"hei ggässe",
+2
+],
+[
+"z ässe",
+2
+],
+[
+"isst",
+2
+],
+[
+"iss doch öppis",
+1
+],
+[
+"öppis z ässe",
+1
+],
+[
+"z ässe hei",
+1
+],
+[
+"si ggässe hei",
+1
+],
+[
+"dihr ggässe heit",
+1
+]
+],
+"grc:5316": [
+[
+"schynt",
+1
+],
+[
+"liecht git",
+1
+]
+],
+"grc:5319": [
+[
+"er offebaret wird",
+1
+],
+[
+"er het zeigt",
+1
+],
+[
+"me gseht",
+1
+],
+[
+"de zeig doch",
+1
+],
+[
+"sölle sichtbar wärde",
+1
+],
+[
+"i ha offebaret",
+1
+],
+[
+"het zeigt",
+1
+],
+[
+"das isch ggange",
+1
+]
+],
+"grc:5320": [
+[
+"offe",
+1
+]
+],
+"grc:5322": [
+[
+"lampe",
+1
+]
+],
+"grc:5330": [
+[
+"pharisäer",
+20
+]
+],
+"grc:5337": [
+[
+"schlächts",
+1
+],
+[
+"böses",
+1
+]
+],
+"grc:5342": [
+[
+"wo treit",
+2
+],
+[
+"treit",
+2
+],
+[
+"bringet s",
+1
+],
+[
+"si hei s bbracht",
+1
+],
+[
+"het bbracht",
+1
+],
+[
+"de bringt s",
+1
+],
+[
+"er treit",
+1
+],
+[
+"träge",
+1
+]
+],
+"grc:5343": [
+[
+"si springe dervo",
+1
+],
+[
+"springt dervo",
+1
+]
+],
+"grc:5346": [
+[
+"er het gantwortet",
+1
+],
+[
+"da het er gseit",
+1
+],
+[
+"seit",
+1
+]
+],
+"grc:5351": [
+[
+"und zgrund geit",
+1
+]
+],
+"grc:5368": [
+[
+"i gärn ha",
+3
+],
+[
+"het lieb",
+2
+],
+[
+"hesch du gärn",
+2
+],
+[
+"du gärn hesch",
+1
+],
+[
+"gärn er gha het",
+1
+],
+[
+"lieb het",
+1
+],
+[
+"gärn",
+1
+],
+[
+"lieb heit",
+1
+]
+],
+"grc:537": [
+[
+"alls",
+2
+]
+],
+"grc:5376": [
+[
+"der philippus",
+8
+],
+[
+"philippus",
+3
+],
+[
+"zum philippus",
+1
+]
+],
+"grc:538": [
+[
+"löt tüüsche",
+1
+]
+],
+"grc:5384": [
+[
+"fründ",
+3
+],
+[
+"fründe",
+3
+]
+],
+"grc:539": [
+[
+"nüüt als tüüsche",
+1
+]
+],
+"grc:5399": [
+[
+"si hei angscht übercho",
+1
+],
+[
+"förchtet nech",
+1
+],
+[
+"si angscht hei gha",
+1
+],
+[
+"häb angscht",
+1
+],
+[
+"het er angscht übercho",
+1
+],
+[
+"reschpäkt ha",
+1
+]
+],
+"grc:5401": [
+[
+"angscht",
+2
+],
+[
+"gförchtet hei",
+1
+],
+[
+"angscht vor",
+1
+],
+[
+"ehrfurcht",
+1
+]
+],
+"grc:5404": [
+[
+"palmezweige",
+1
+]
+],
+"grc:5409": [
+[
+"er het treit",
+1
+]
+],
+"grc:5416": [
+[
+"e geisle",
+1
+]
+],
+"grc:5418": [
+[
+"wo se trennt het",
+1
+]
+],
+"grc:5421": [
+[
+"brunne",
+1
+],
+[
+"dä brunne",
+1
+]
+],
+"grc:5428": [
+[
+"verstand",
+1
+]
+],
+"grc:543": [
+[
+"ufölgige",
+1
+],
+[
+"ihm nid folge",
+1
+]
+],
+"grc:5438": [
+[
+"chefi",
+1
+]
+],
+"grc:544": [
+[
+"nid folget",
+1
+]
+],
+"grc:5442": [
+[
+"dä bhaltet",
+1
+],
+[
+"se bhaltet",
+1
+],
+[
+"i ha uf se ufpasst",
+1
+]
+],
+"grc:5449": [
+[
+"vo natur uus",
+1
+]
+],
+"grc:5455": [
+[
+"grüeft het",
+1
+],
+[
+"da rüeft",
+1
+],
+[
+"rüef",
+1
+],
+[
+"si hei la cho",
+1
+],
+[
+"hei si la cho",
+1
+],
+[
+"er rüeft",
+1
+],
+[
+"het grüeft",
+1
+],
+[
+"rüeft",
+1
+]
+],
+"grc:5456": [
+[
+"stimm",
+11
+],
+[
+"bi d stimm",
+1
+],
+[
+"ruusche",
+1
+],
+[
+"lut",
+1
+],
+[
+"e stimm",
+1
+]
+],
+"grc:5457": [
+[
+"liecht",
+23
+],
+[
+"vom liecht",
+2
+],
+[
+"ds liecht",
+1
+],
+[
+"als liecht",
+1
+],
+[
+"syt dihr liecht",
+1
+]
+],
+"grc:5461": [
+[
+"liecht git",
+1
+],
+[
+"er söll uftue",
+1
+],
+[
+"allne zeige",
+1
+]
+],
+"grc:5463": [
+[
+"und er fröit sech",
+1
+],
+[
+"sech chöi fröie",
+1
+],
+[
+"isch glücklech gsi",
+1
+],
+[
+"bin i froh",
+1
+],
+[
+"würdet dihr nech fröie",
+1
+],
+[
+"wird sech fröie",
+1
+],
+[
+"de fröit sech",
+1
+],
+[
+"gott grüess di",
+1
+]
+],
+"grc:547": [
+[
+"drööje",
+1
+]
+],
+"grc:5476": [
+[
+"uf e bode",
+1
+],
+[
+"a bode",
+1
+]
+],
+"grc:5479": [
+[
+"fröid",
+8
+],
+[
+"vo härze",
+1
+]
+],
+"grc:5483": [
+[
+"und vergäbet",
+1
+],
+[
+"vergä het",
+1
+]
+],
+"grc:5484": [
+[
+"drum",
+2
+]
+],
+"grc:5485": [
+[
+"gnad",
+11
+],
+[
+"us gnad",
+2
+],
+[
+"sy gnad",
+2
+],
+[
+"gnad syg",
+1
+]
+],
+"grc:5487": [
+[
+"het er gschänkt",
+1
+]
+],
+"grc:5493": [
+[
+"bach",
+1
+]
+],
+"grc:5494": [
+[
+"winter",
+1
+]
+],
+"grc:5495": [
+[
+"händ",
+10
+],
+[
+"hand",
+6
+]
+],
+"grc:5499": [
+[
+"wo vo mönschehand gmacht wird",
+1
+]
+],
+"grc:5501": [
+[
+"no erger",
+1
+]
+],
+"grc:5504": [
+[
+"geschter",
+1
+]
+],
+"grc:5506": [
+[
+"oberscht",
+1
+]
+],
+"grc:5509": [
+[
+"underchleid",
+2
+]
+],
+"grc:5520": [
+[
+"wiso syt dihr de toub",
+1
+]
+],
+"grc:5526": [
+[
+"satt worde syt",
+1
+]
+],
+"grc:5528": [
+[
+"gras",
+1
+]
+],
+"grc:5532": [
+[
+"nötig",
+2
+],
+[
+"mues",
+1
+],
+[
+"bruuche",
+1
+],
+[
+"not",
+1
+],
+[
+"wo s nötig isch",
+1
+]
+],
+"grc:5543": [
+[
+"fründlech",
+1
+]
+],
+"grc:5544": [
+[
+"er isch guet",
+1
+]
+],
+"grc:5547": [
+[
+"chrischtus",
+58
+],
+[
+"vo chrischtus",
+3
+],
+[
+"der chrischtus",
+1
+],
+[
+"als chrischtus",
+1
+],
+[
+"vor chrischtus",
+1
+]
+],
+"grc:5550": [
+[
+"lang",
+2
+],
+[
+"churz",
+1
+],
+[
+"zyt",
+1
+]
+],
+"grc:5560": [
+[
+"lahmi",
+1
+]
+],
+"grc:5561": [
+[
+"fälder",
+1
+],
+[
+"gäget",
+1
+],
+[
+"land",
+1
+]
+],
+"grc:5562": [
+[
+"het gfasst",
+1
+],
+[
+"platz het",
+1
+],
+[
+"de hätt platz",
+1
+]
+],
+"grc:5564": [
+[
+"bitz land",
+1
+]
+],
+"grc:5565": [
+[
+"ohni",
+3
+],
+[
+"für sich",
+1
+]
+],
+"grc:5567": [
+[
+"spilet",
+1
+]
+],
+"grc:5568": [
+[
+"mit psalme",
+1
+]
+],
+"grc:5579": [
+[
+"lügt",
+1
+],
+[
+"lugi",
+1
+]
+],
+"grc:5583": [
+[
+"e lugner",
+2
+]
+],
+"grc:5590": [
+[
+"läbe",
+8
+],
+[
+"ungwüsse",
+1
+],
+[
+"seel",
+1
+],
+[
+"ganzer seel",
+1
+]
+],
+"grc:5592": [
+[
+"chalt",
+1
+]
+],
+"grc:5596": [
+[
+"bitz brot",
+2
+],
+[
+"bitz",
+2
+]
+],
+"grc:5602": [
+[
+"da",
+4
+],
+[
+"da häre",
+1
+]
+],
+"grc:5603": [
+[
+"gsäng",
+1
+]
+],
+"grc:5610": [
+[
+"stund",
+13
+],
+[
+"d stund",
+5
+],
+[
+"e zyt",
+2
+],
+[
+"am",
+2
+],
+[
+"namittag",
+1
+],
+[
+"zyt",
+1
+],
+[
+"e zytlang",
+1
+]
+],
+"grc:5613": [
+[
+"wo",
+12
+],
+[
+"wi",
+8
+],
+[
+"öppe",
+7
+],
+[
+"so wi",
+4
+],
+[
+"solang",
+2
+],
+[
+"als",
+2
+],
+[
+"wi we",
+2
+],
+[
+"eso halb",
+1
+]
+],
+"grc:5614": [
+[
+"hosianna",
+1
+]
+],
+"grc:5618": [
+[
+"wi",
+2
+]
+],
+"grc:5620": [
+[
+"dass",
+1
+]
+],
+"grc:5621": [
+[
+"ohr",
+2
+]
+],
+"grc:5623": [
+[
+"nützt",
+1
+],
+[
+"dihr usrichtet",
+1
+]
+],
+"grc:565": [
+[
+"sy ggange",
+3
+],
+[
+"isch er ggange",
+3
+],
+[
+"isch ggange",
+2
+],
+[
+"isch zrügg",
+1
+],
+[
+"isch gfahre",
+1
+],
+[
+"sy abgfahre",
+1
+],
+[
+"sölle mer gah",
+1
+],
+[
+"bin i ggange",
+1
+]
+],
+"grc:571": [
+[
+"ungläubig",
+1
+]
+],
+"grc:572": [
+[
+"ufrichtigem",
+1
+]
+],
+"grc:575": [
+[
+"vo",
+23
+],
+[
+"vom",
+3
+],
+[
+"us",
+3
+],
+[
+"vo us",
+2
+],
+[
+"vor",
+2
+],
+[
+"vo aa",
+2
+],
+[
+"vo här",
+1
+],
+[
+"mer",
+1
+]
+],
+"grc:576": [
+[
+"si usgstige sy",
+1
+]
+],
+"grc:59": [
+[
+"z choufe",
+1
+],
+[
+"chöi mer choufe",
+1
+],
+[
+"gang go ychoufe",
+1
+]
+],
+"grc:599": [
+[
+"stirbt",
+5
+],
+[
+"stärbe",
+4
+],
+[
+"dihr stärbet",
+2
+],
+[
+"isch gstorbe",
+2
+],
+[
+"gstorbe",
+2
+],
+[
+"am stärbe",
+1
+],
+[
+"sy gstorbe",
+1
+],
+[
+"gstorbe sy",
+1
+]
+],
+"grc:601": [
+[
+"isch offebaret worde",
+1
+],
+[
+"s offebaret worden isch",
+1
+]
+],
+"grc:602": [
+[
+"offebarig",
+1
+],
+[
+"nen offebarig",
+1
+]
+],
+"grc:604": [
+[
+"het er la fride mache",
+1
+]
+],
+"grc:609": [
+[
+"hout ab",
+1
+],
+[
+"abghoue het",
+1
+]
+],
+"grc:611": [
+[
+"het gantwortet",
+52
+],
+[
+"hei gantwortet",
+7
+],
+[
+"antwortet",
+5
+],
+[
+"si hei gantwortet",
+4
+],
+[
+"si hein gantwortet",
+3
+],
+[
+"er het gantwortet",
+2
+],
+[
+"hein gantwortet",
+2
+],
+[
+"hei",
+1
+]
+],
+"grc:612": [
+[
+"en antwort",
+1
+],
+[
+"antwort",
+1
+]
+],
+"grc:613": [
+[
+"isch es versteckt gsi",
+1
+]
+],
+"grc:615": [
+[
+"umbringe",
+6
+],
+[
+"umzbringe",
+3
+],
+[
+"wott er umbringe",
+1
+],
+[
+"umbringt",
+1
+],
+[
+"hirichte",
+1
+],
+[
+"het er umbbracht",
+1
+]
+],
+"grc:622": [
+[
+"verlore geit",
+2
+],
+[
+"vergeit",
+1
+],
+[
+"i verlüüre",
+1
+],
+[
+"kabutt z mache",
+1
+],
+[
+"si gange zgrund",
+1
+],
+[
+"zgrund geit",
+1
+],
+[
+"dä verlüürt",
+1
+],
+[
+"isch zgrund ggange",
+1
+]
+],
+"grc:629": [
+[
+"erlöst",
+1
+],
+[
+"erlöst sy",
+1
+],
+[
+"vo der erlösig",
+1
+]
+],
+"grc:630": [
+[
+"freizla",
+2
+],
+[
+"i freigibe",
+1
+],
+[
+"dass i freigibe",
+1
+],
+[
+"du freilasch",
+1
+]
+],
+"grc:639": [
+[
+"und sy ratlos gsi",
+1
+]
+],
+"grc:649": [
+[
+"gschickt het",
+7
+],
+[
+"gschickt hesch",
+5
+],
+[
+"het gschickt",
+4
+],
+[
+"gschickt",
+3
+],
+[
+"du gschickt hesch",
+2
+],
+[
+"gschickt hei",
+1
+],
+[
+"die wo me gschickt het",
+1
+],
+[
+"ha gschickt",
+1
+]
+],
+"grc:652": [
+[
+"aposchtle",
+2
+],
+[
+"e bote",
+1
+],
+[
+"aposchtel",
+1
+],
+[
+"als aposchtle",
+1
+]
+],
+"grc:656": [
+[
+"us der synagoge usgschlosse",
+2
+],
+[
+"us der synagoge",
+1
+]
+],
+"grc:659": [
+[
+"söllet abzie",
+1
+],
+[
+"leget wäg",
+1
+]
+],
+"grc:680": [
+[
+"häb fescht",
+1
+]
+],
+"grc:684": [
+[
+"verdärbe",
+1
+]
+],
+"grc:686": [
+[
+"so",
+1
+]
+],
+"grc:69": [
+[
+"syt wach",
+1
+]
+],
+"grc:701": [
+[
+"gfallt",
+1
+]
+],
+"grc:707": [
+[
+"arimathäa",
+1
+]
+],
+"grc:709": [
+[
+"cho zmorge ässe",
+1
+],
+[
+"si zmorge ggässe hei",
+1
+]
+],
+"grc:71": [
+[
+"chömet mir gange",
+3
+],
+[
+"er het bbracht",
+1
+],
+[
+"heit dihr bbracht",
+1
+],
+[
+"bringe",
+1
+],
+[
+"du hei si bbracht",
+1
+],
+[
+"härefüere",
+1
+],
+[
+"mir gange",
+1
+],
+[
+"hei ne gfüert",
+1
+]
+],
+"grc:714": [
+[
+"längt",
+1
+],
+[
+"isch das gnue",
+1
+]
+],
+"grc:720": [
+[
+"het s abgstritte",
+2
+],
+[
+"abgstritte",
+1
+],
+[
+"du verlougnet hesch",
+1
+]
+],
+"grc:721": [
+[
+"lämmer",
+1
+]
+],
+"grc:726": [
+[
+"mit gwalt mitnä",
+1
+],
+[
+"packt",
+1
+],
+[
+"cha rysse",
+1
+],
+[
+"se rysse",
+1
+]
+],
+"grc:728": [
+[
+"d aazalig",
+1
+]
+],
+"grc:729": [
+[
+"ohni naht",
+1
+]
+],
+"grc:737": [
+[
+"jitz",
+7
+],
+[
+"hütt",
+1
+],
+[
+"jitz scho",
+1
+],
+[
+"jitz aa",
+1
+],
+[
+"jitz no",
+1
+]
+],
+"grc:740": [
+[
+"brot",
+22
+],
+[
+"gärschtebrot",
+2
+]
+],
+"grc:746": [
+[
+"aafang",
+5
+],
+[
+"aafang aa",
+2
+],
+[
+"herrschafte",
+2
+],
+[
+"isch ds erschte gsi",
+1
+],
+[
+"herrschaft",
+1
+]
+],
+"grc:749": [
+[
+"oberprieschter",
+9
+],
+[
+"hoheprieschter",
+9
+],
+[
+"oberpriester",
+1
+],
+[
+"vom hoheprieschter",
+1
+],
+[
+"der hoheprieschter",
+1
+]
+],
+"grc:75": [
+[
+"für mi gkämpft",
+1
+]
+],
+"grc:755": [
+[
+"tafelmeischter",
+3
+]
+],
+"grc:756": [
+[
+"fat aa",
+1
+]
+],
+"grc:758": [
+[
+"ratsherre",
+3
+],
+[
+"herrscher",
+3
+],
+[
+"und isch e ratsherr gsi",
+1
+],
+[
+"der herrscher",
+1
+]
+],
+"grc:759": [
+[
+"balsam",
+1
+]
+],
+"grc:766": [
+[
+"usgürte",
+1
+]
+],
+"grc:769": [
+[
+"chrank",
+1
+],
+[
+"chrankheit",
+1
+]
+],
+"grc:770": [
+[
+"isch chrank gsi",
+2
+],
+[
+"chrank",
+2
+],
+[
+"chranki",
+1
+],
+[
+"chranke",
+1
+],
+[
+"isch chrank",
+1
+],
+[
+"dä chrank isch",
+1
+]
+],
+"grc:781": [
+[
+"dumme",
+1
+]
+],
+"grc:79": [
+[
+"schwöschter",
+5
+],
+[
+"schwöschtere",
+1
+]
+],
+"grc:80": [
+[
+"brueder",
+9
+],
+[
+"brüeder",
+5
+],
+[
+"syne brüeder",
+1
+],
+[
+"gschwüschterti",
+1
+]
+],
+"grc:810": [
+[
+"mene liederleche läbe",
+1
+]
+],
+"grc:818": [
+[
+"tüet verachte",
+1
+]
+],
+"grc:833": [
+[
+"schafpferch",
+1
+],
+[
+"pferch",
+1
+],
+[
+"hof",
+1
+]
+],
+"grc:837": [
+[
+"wachse",
+1
+],
+[
+"und wachst",
+1
+],
+[
+"und härewachse",
+1
+]
+],
+"grc:838": [
+[
+"und so wachst",
+1
+]
+],
+"grc:846": [
+[
+"ne",
+206
+],
+[
+"ihm",
+145
+],
+[
+"zuen ihm",
+67
+],
+[
+"zue ne",
+36
+],
+[
+"se",
+34
+],
+[
+"sy",
+32
+],
+[
+"syni",
+30
+],
+[
+"syne",
+20
+]
+],
+"grc:847": [
+[
+"ihm",
+1
+]
+],
+"grc:859": [
+[
+"und sy üüs vergä",
+1
+]
+],
+"grc:860": [
+[
+"glänk",
+1
+]
+],
+"grc:861": [
+[
+"nere liebi wo nie vergeit",
+1
+]
+],
+"grc:863": [
+[
+"da het er verla",
+1
+],
+[
+"het la sta",
+1
+],
+[
+"het verla",
+1
+],
+[
+"er het gla",
+1
+],
+[
+"lat la sy",
+1
+],
+[
+"löt",
+1
+],
+[
+"mir la mache",
+1
+],
+[
+"la la sy",
+1
+]
+],
+"grc:878": [
+[
+"unvernünftig",
+1
+]
+],
+"grc:899": [
+[
+"tief",
+1
+]
+],
+"grc:901": [
+[
+"tief",
+1
+]
+],
+"grc:902": [
+[
+"palmezweige",
+1
+]
+],
+"grc:906": [
+[
+"lege",
+2
+],
+[
+"cho",
+1
+],
+[
+"abe treit",
+1
+],
+[
+"söll wärfe",
+1
+],
+[
+"se z wärfe",
+1
+],
+[
+"me drygleit het",
+1
+],
+[
+"het ggä",
+1
+],
+[
+"schüttet er",
+1
+]
+],
+"grc:907": [
+[
+"touft",
+3
+],
+[
+"het touft",
+3
+],
+[
+"toufsch",
+1
+],
+[
+"toufe",
+1
+],
+[
+"und toufe",
+1
+],
+[
+"für z toufe",
+1
+],
+[
+"hei sech la toufe",
+1
+],
+[
+"touft jitz",
+1
+]
+],
+"grc:908": [
+[
+"toufi",
+1
+]
+],
+"grc:911": [
+[
+"tünkle",
+1
+],
+[
+"er tünklet",
+1
+]
+],
+"grc:912": [
+[
+"barabbas",
+2
+]
+],
+"grc:93": [
+[
+"unrächt",
+1
+]
+],
+"grc:932": [
+[
+"rych",
+6
+]
+],
+"grc:935": [
+[
+"chünig",
+9
+],
+[
+"der chünig",
+2
+],
+[
+"zum chünig",
+2
+],
+[
+"e chünig",
+2
+],
+[
+"andere chünig",
+1
+]
+],
+"grc:937": [
+[
+"beamte vom chünig",
+1
+],
+[
+"beamte",
+1
+]
+],
+"grc:941": [
+[
+"da hei ufgläse",
+1
+],
+[
+"het geng öppis für sich gno",
+1
+],
+[
+"vertraget s",
+1
+],
+[
+"er het treit",
+1
+],
+[
+"furttreit hesch",
+1
+]
+],
+"grc:956": [
+[
+"pfyle",
+1
+]
+],
+"grc:963": [
+[
+"betanie",
+4
+]
+],
+"grc:964": [
+[
+"betzata",
+1
+]
+],
+"grc:965": [
+[
+"betlehem",
+1
+]
+],
+"grc:966": [
+[
+"betsaida",
+2
+]
+],
+"grc:968": [
+[
+"e richterstuel",
+1
+]
+],
+"grc:975": [
+[
+"buech",
+1
+],
+[
+"büecher",
+1
+]
+],
+"grc:977": [
+[
+"wo ggässe hei",
+1
+]
+],
+"grc:987": [
+[
+"du läschterisch gott nume",
+1
+]
+],
+"grc:988": [
+[
+"der läschterig",
+1
+],
+[
+"ds läschtere",
+1
+]
+],
+"grc:991": [
+[
+"er gseht",
+2
+],
+[
+"und gseht",
+2
+],
+[
+"gseht der johannes",
+1
+],
+[
+"het er chönne gseh",
+1
+],
+[
+"jitz gsehn i",
+1
+],
+[
+"cha n er gseh",
+1
+],
+[
+"er cha gseh",
+1
+],
+[
+"und gsehn i",
+1
+]
+],
+"grc:994": [
+[
+"vo eim wo rüeft",
+1
+]
+],
 "hbo:0001": [
 [
 "vatter",

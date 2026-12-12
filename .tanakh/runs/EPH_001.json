@@ -1,0 +1,28 @@
+{
+ "book": "EPH",
+ "chapter": 1,
+ "main": "main",
+ "drafts": {
+  "main": {
+   "run": "main@2026-10-06",
+   "label": "main",
+   "model": "claude (model not recorded)",
+   "code": "ca4f364b",
+   "register": "9ca9e94dbce6",
+   "built": "2026-10-06",
+   "kind of draft": "main",
+   "screen": {
+    "verbatim": "passed",
+    "threshold": {
+     "run": 10,
+     "share": 0.8,
+     "min_run": 5,
+     "scope": "same verse"
+    },
+    "against": "the team's text",
+    "checked": "2026-12-12"
+   },
+   "publisher": "larsgson"
+  }
+ }
+}
